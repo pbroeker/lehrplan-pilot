@@ -2,7 +2,7 @@
   "BW": {"name": "Baden-Württemberg", "art": "zusammenfassung", "quelle": "https://www.bildungsplaene-bw.de/,Lde/Startseite"},
   "BY": {"name": "Bayern", "art": "wortlaut", "quelle": "https://www.lehrplanplus.bayern.de/"},
   "BE": {"name": "Berlin", "art": "zusammenfassung", "quelle": "https://bildungsserver.berlin-brandenburg.de/unterricht/rahmenlehrplaene/"},
-  "BB": {"name": "Brandenburg", "art": "zusammenfassung", "quelle": "https://bildungsserver.berlin-brandenburg.de/unterricht/rahmenlehrplaene/"},
+  "BB": {"name": "Brandenburg", "gemeinsam_mit": "BE", "art": "zusammenfassung", "quelle": "https://bildungsserver.berlin-brandenburg.de/unterricht/rahmenlehrplaene/"},
   "HB": {"name": "Bremen", "art": "zusammenfassung", "quelle": "https://www.lis.bremen.de/schulqualitaet/bildungsplaene-21942"},
   "HH": {"name": "Hamburg", "art": "zusammenfassung", "quelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/schulbehoerde/veroeffentlichungen/bildungsplaene/"},
   "HE": {"name": "Hessen", "art": "zusammenfassung", "quelle": "https://kultus.hessen.de/Unterricht/Kerncurricula-und-Lehrplaene/Kerncurricula"},

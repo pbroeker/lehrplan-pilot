@@ -13,6 +13,8 @@ Fragen, die damit gehen:
 |---|---|---|
 | BY | Bayern | amtlicher Wortlaut |
 | ST | Sachsen-Anhalt | amtlicher Wortlaut |
+| BE | Berlin | eigene Zusammenfassung |
+| BB | Brandenburg | eigene Zusammenfassung; mit Berlin gemeinsame Pläne liegen unter `BE`, Oberstufe Deutsch, Englisch und Mathematik fehlen noch |
 | NW | Nordrhein-Westfalen | eigene Zusammenfassung, bisher nur Biologie Gymnasium Sek I |
 
 Alle Schulformen, Fächer und Jahrgänge stehen in [DE/index.md](DE/index.md) und den Übersichten der Länder. Weitere Länder folgen.
@@ -63,7 +65,7 @@ DE/<Land>/<Schulform>/<Fach>/<Jahrgang>/lehrplan/
 ```
 
 - **Land** ist das amtliche Länderkürzel, zum Beispiel `BY` für Bayern, `ST` für Sachsen-Anhalt und `NW` für Nordrhein-Westfalen.
-- **Jahrgang** ist eine Klasse (`08`) oder eine Spanne (`07-10`), je nachdem, wie das Land plant.
+- **Jahrgang** ist eine Klasse (`08`), eine Spanne (`07-10`) oder eine Phase der Oberstufe (`E`, `Q1-Q4`), je nachdem, wie das Land plant.
 - Gibt es mehrere Fassungen, etwa grundlegendes und erhöhtes Niveau, liegt unter `lehrplan/` je ein Unterordner.
 - Die Nummern der einzelnen Punkte, etwa `B5/6-1-K1`, sind selbst vergeben und nicht amtlich.
 

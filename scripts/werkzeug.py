@@ -18,7 +18,7 @@ WURZEL = Path(__file__).resolve().parent.parent
 LAENDER = json.loads((WURZEL / "scripts/laender.json").read_text(encoding="utf-8"))
 MAX_DATEIEN = 200  # claude.ai lehnt ZIP-Dateien mit mehr Dateien ab
 ERLAUBT = re.compile(r"^(inhalt|vorbemerkungen|lernbereich-\d{2})\.md$")
-JAHRGANG = re.compile(r"^\d{2}(-\d{2})?$")
+JAHRGANG = re.compile(r"^(\d{2}(-\d{2})?|EF?|Q\d(-Q\d)?)$")
 ART = {"wortlaut": "amtlicher Wortlaut", "zusammenfassung": "eigene Zusammenfassung"}
 HINWEIS = "<!-- Automatisch erzeugt mit scripts/werkzeug.py index, nicht von Hand ändern. -->\n"
 
@@ -61,6 +61,10 @@ def index_land(kuerzel, eintraege=None):
     for schulform, faecher in tabelle.items():
         zeilen += [f"\n## {schulform}\n", "| Fach | Jahrgänge |", "|---|---|"]
         zeilen += [f"| {fach} | {'; '.join(j)} |" for fach, j in faecher.items()]
+    hinweise = WURZEL / "DE" / kuerzel / "inhalt.md"
+    if hinweise.is_file():
+        text = hinweise.read_text(encoding="utf-8").split("\n", 1)[1].strip()
+        zeilen += ["\n## Hinweise zu diesem Land\n", text]
     return "\n".join(zeilen) + "\n"
 
 
@@ -106,7 +110,7 @@ def pruefen():
         for datei in sorted(p for p in land.rglob("*") if p.is_file()):
             teile = datei.relative_to(land).parts
             if len(teile) == 1:
-                if teile[0] not in ("LIZENZ.md", "index.md"):
+                if teile[0] not in ("LIZENZ.md", "index.md", "inhalt.md"):
                     melde(datei, "gehört nicht in den Landesordner")
                 continue
             if (len(teile) not in (5, 6) or not JAHRGANG.match(teile[2])
@@ -168,7 +172,9 @@ def baue_paket(name, titel, quellen):
     skill = skill.replace("\n## Ablage\n", zusatz + "\n## Ablage\n", 1)
     inhalt["SKILL.md"] = skill
     inhalt["DE/index.md"] = index_gesamt()
-    for land in sorted({q.relative_to(WURZEL).parts[1] for q in quellen}):
+    laender = {q.relative_to(WURZEL).parts[1] for q in quellen}
+    laender |= {k for k in vorhandene() if LAENDER[k].get("gemeinsam_mit") in laender}
+    for land in sorted(laender):
         basis = WURZEL / "DE" / land
         auswahl = [p for p in plaene(basis)
                    if any((basis / p[0] / p[1] / p[2]).is_relative_to(q) or q.is_relative_to(basis / p[0] / p[1] / p[2])
@@ -184,6 +190,18 @@ def baue_paket(name, titel, quellen):
         for pfad, text in inhalt.items():
             z.writestr(zipfile.ZipInfo(f"{name}/{pfad}"), text.encode("utf-8"), zipfile.ZIP_DEFLATED)
     print(f"dist/{ziel.name}: {len(inhalt)} Dateien, {ziel.stat().st_size // 1024} KB")
+
+
+def unterordner_namen(pfade):
+    return sorted({p.name for pfad in pfade for p in ordner(pfad)})
+
+
+def landesgruppen():
+    """Länder mit gemeinsamen Plänen (Feld „gemeinsam_mit“) kommen in dasselbe Paket."""
+    da = vorhandene()
+    for k in da:
+        if LAENDER[k].get("gemeinsam_mit") not in da:
+            yield [k] + [a for a in da if LAENDER[a].get("gemeinsam_mit") == k]
 
 
 def kurz(text):
@@ -206,17 +224,20 @@ def paket(auswahl):
         return 0
     shutil.rmtree(dist, ignore_errors=True)
     dist.mkdir()
-    for k in vorhandene():
-        name = LAENDER[k]["name"]
-        for schulform in ordner(WURZEL / "DE" / k):
-            if len(dateien([schulform])) + 4 <= MAX_DATEIEN:
-                faecher = ", ".join(f.name for f in ordner(schulform))
-                baue_paket(f"lehrplan-{kurz(k)}-{kurz(schulform.name)}",
-                           f"{name}, {schulform.name} ({faecher})", [schulform])
+    for gruppe in landesgruppen():
+        name = " und ".join(LAENDER[k]["name"] for k in gruppe)
+        kuerzel = "-".join(kurz(k) for k in gruppe)
+        for schulform in unterordner_namen([WURZEL / "DE" / k for k in gruppe]):
+            quellen = [WURZEL / "DE" / k / schulform for k in gruppe]
+            quellen = [q for q in quellen if q.is_dir()]
+            faecher = unterordner_namen(quellen)
+            basis = f"lehrplan-{kuerzel}-{kurz(schulform)}"
+            if len(dateien(quellen)) + 2 + 2 * len(gruppe) <= MAX_DATEIEN:
+                baue_paket(basis, f"{name}, {schulform} ({', '.join(faecher)})", quellen)
                 continue
-            for fach in ordner(schulform):
-                baue_paket(f"lehrplan-{kurz(k)}-{kurz(schulform.name)}-{kurz(fach.name)}",
-                           f"{name}, {schulform.name}, {fach.name}", [fach])
+            for fach in faecher:
+                baue_paket(f"{basis}-{kurz(fach)}", f"{name}, {schulform}, {fach}",
+                           [q / fach for q in quellen if (q / fach).is_dir()])
     return 0
 
 

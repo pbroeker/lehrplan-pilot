@@ -12,14 +12,15 @@ Lehrpläne deutscher Bundesländer als kleine Markdown-Dateien. Lies von oben na
 `DE/<Land>/<Schulform>/<Fach>/<Jahrgang>/lehrplan/[<Fassung>/]`
 
 - **Land:** amtliches Kürzel. BW Baden-Württemberg, BY Bayern, BE Berlin, BB Brandenburg, HB Bremen, HH Hamburg, HE Hessen, MV Mecklenburg-Vorpommern, NI Niedersachsen, NW Nordrhein-Westfalen, RP Rheinland-Pfalz, SL Saarland, SN Sachsen, ST Sachsen-Anhalt, SH Schleswig-Holstein, TH Thüringen.
-- **Jahrgang:** zweistellig, `08` oder als Spanne `07-10`. Klasse 8 kann also in `08`, `07-08` oder `07-10` stehen.
+- **Jahrgang:** zweistellig, `08` oder als Spanne `07-10`. Klasse 8 kann also in `08`, `07-08` oder `07-10` stehen. In der Oberstufe auch `E` oder `EF` (Einführungsphase) und `Q1-Q4` (Qualifikationsphase).
+- **Schulform:** Manche Pläne gelten für mehrere Schulformen. Der Ordner heißt dann etwa `Jahrgangsstufen-1-10` oder `Oberstufe`.
 - **Fach:** heißt je nach Land anders oder steckt in einem Verbund. In Bayern gehört Biologie am Gymnasium in 5 bis 7 zu `Natur-und-Technik`.
 - **Fassung:** gibt es nur manchmal, etwa `grundlegend` und `erhoeht` oder `hauptschulabschluss` und `realschulabschluss`.
 
 ## Vorgehen
 
 1. **Angaben klären:** Land, Schulform, Fach, Jahrgang, bei Bedarf Fassung. Nutze, was aus dem Gespräch hervorgeht. Frag nur nach, was fehlt und das Ergebnis ändert, und zwar in einer einzigen Frage.
-2. **`DE/<Land>/index.md` lesen.** Dort stehen alle vorhandenen Fächer und Jahrgänge. Fehlt der Ordner des Landes, lies `DE/index.md`: Dort steht der Link zur amtlichen Quelle.
+2. **`DE/<Land>/index.md` lesen.** Dort stehen alle vorhandenen Fächer und Jahrgänge und, falls nötig, Hinweise zum Land. Berlin und Brandenburg teilen sich viele Pläne: Sie liegen unter `DE/BE/`, aber nicht jeder gilt auch für Brandenburg. Prüfe dort die Zeile `Gilt für`. Fehlt der Ordner des Landes, lies `DE/index.md`: Dort steht der Link zur amtlichen Quelle.
 3. **`inhalt.md` im passenden Ordner lesen.** Sie nennt die Themen und die Datei zu jedem Thema. Verweist sie auf mehrere Fassungen, lies danach die `inhalt.md` der passenden Fassung.
 4. **Nur die passenden `lernbereich-XX.md` lesen,** meist eine, bei Querschnittsthemen zwei oder drei. `vorbemerkungen.md` nur, wenn es um übergreifende Kompetenzen oder Kürzel wie `UF1` geht.
 

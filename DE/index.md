@@ -9,6 +9,8 @@ Die Kürzel sind die amtlichen Länderkürzel. Bei vorhandenen Ländern weiter m
 | Kürzel | Land | Schulformen | Art des Textes |
 |---|---|---|---|
 | BY | Bayern | Gymnasium, Mittelschule, Realschule | amtlicher Wortlaut |
+| BE | Berlin | Jahrgangsstufen-1-10, Oberstufe | eigene Zusammenfassung |
+| BB | Brandenburg | Oberstufe | eigene Zusammenfassung |
 | NW | Nordrhein-Westfalen | Gymnasium | eigene Zusammenfassung |
 | ST | Sachsen-Anhalt | Gymnasium, Sekundarschule | amtlicher Wortlaut |
 
@@ -17,8 +19,6 @@ Die Kürzel sind die amtlichen Länderkürzel. Bei vorhandenen Ländern weiter m
 | Kürzel | Land | Amtliche Quelle |
 |---|---|---|
 | BW | Baden-Württemberg | https://www.bildungsplaene-bw.de/,Lde/Startseite |
-| BE | Berlin | https://bildungsserver.berlin-brandenburg.de/unterricht/rahmenlehrplaene/ |
-| BB | Brandenburg | https://bildungsserver.berlin-brandenburg.de/unterricht/rahmenlehrplaene/ |
 | HB | Bremen | https://www.lis.bremen.de/schulqualitaet/bildungsplaene-21942 |
 | HH | Hamburg | https://www.hamburg.de/politik-und-verwaltung/behoerden/schulbehoerde/veroeffentlichungen/bildungsplaene/ |
 | HE | Hessen | https://kultus.hessen.de/Unterricht/Kerncurricula-und-Lehrplaene/Kerncurricula |
