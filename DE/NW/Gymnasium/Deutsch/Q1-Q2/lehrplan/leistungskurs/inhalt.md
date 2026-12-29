@@ -1,0 +1,31 @@
+# Übersicht: Lehrplan gymnasiale Oberstufe, Deutsch, Qualifikationsphase (Q1 und Q2), Leistungskurs, Nordrhein-Westfalen
+
+**Diese Datei zuerst lesen.** Sie zeigt, welcher Teil des Lehrplans in welcher Datei steht.
+
+- **Gilt für:** Nordrhein-Westfalen, gymnasiale Oberstufe an Gymnasium und Gesamtschule: Deutsch, Qualifikationsphase (Q1 und Q2), Leistungskurs
+- **Quelle:** Kernlehrplan für die Sekundarstufe II Gymnasium/Gesamtschule in Nordrhein-Westfalen, Deutsch, Heft 4701, Runderlass vom 24.05.2023, Kapitel 2.3, 3 und 4; Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen
+- **Original:** https://lehrplannavigator.nrw.de/
+- **Gültigkeit:** gültig für die Oberstufe ab Schuljahr 2023/24, aufsteigend; ab 01.08.2027 löst ein neuer Kernlehrplan ihn von der Einführungsphase an schrittweise ab (geprüft am 29.12.2026)
+- **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
+- **Ablage:** `DE/NW/Gymnasium/Deutsch/Q1-Q2/lehrplan/leistungskurs/`
+
+## 1. Inhaltsfelder
+
+| Nr. | Inhaltsfeld | Umfang | Datei |
+|---|---|---|---|
+| 1 | Sprache | Leistungskurs | `lernbereich-01.md` |
+| 2 | Texte | Leistungskurs | `lernbereich-02.md` |
+| 3 | Kommunikation | Leistungskurs | `lernbereich-03.md` |
+| 4 | Medien | Leistungskurs | `lernbereich-04.md` |
+| – | Übergreifende Kompetenzen und Vorbemerkungen | gilt durchgehend | `vorbemerkungen.md` |
+
+Alle vier Inhaltsfelder sind für den Leistungskurs verbindlich. Der Grundkurs ist schmaler und steht in einem eigenen Ordner.
+Die Verteilung auf Halbjahre und Stunden legt die Schule fest. Zusätzlich gelten die jährlichen Abiturvorgaben des Ministeriums, dort stehen auch die Pflichtlektüren. Die Kompetenzen sind nach Rezeption (lesen, zuhören, untersuchen) und Produktion (schreiben, sprechen, gestalten) geordnet.
+
+## 2. Nummern der Lehrplanpunkte
+
+Jeder Punkt hat eine feste Nummer, z. B. `NDL-1-I1`: Fach und Stufe, Inhaltsfeld, laufende Nummer. `I` steht für Inhalte, `K` für Kompetenzen, `U` für Untersuchungen und Experimente. Die Nummern sind selbst vergeben. Kürzel in Klammern am Ende eines Punktes stammen aus dem Lehrplan.
+
+## 3. Nutzungsrechte und Genauigkeit
+
+Für den Kernlehrplan liegt keine Erlaubnis zur Weitergabe im Wortlaut vor. Deshalb steht hier eine eigene Zusammenfassung. Für wörtliche Zitate bitte den Originaltext verwenden. Nicht enthalten: die allgemeinen Kapitel zu Aufgaben des Fachs, Leistungsbewertung und Qualitätssicherung.

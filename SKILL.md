@@ -43,7 +43,7 @@ Such mit Wortstämmen und beiden Schreibweisen. Kein Treffer heißt noch nicht, 
 - **Wortlaut oder Zusammenfassung:** Im Kopf jeder Datei steht `Art des Textes`. Nur „amtlicher Wortlaut“ darfst du als Zitat wiedergeben. Bei „eigene Zusammenfassung“ weist du darauf hin, dass für Zitate das Original nötig ist.
 - **Quelle nennen:** Lehrplan und Stand aus der Zeile `Quelle`, dazu die Nummern der verwendeten Punkte, z. B. `B5/6-1-K1`. Die Nummern stammen aus diesem Projekt, nicht aus dem amtlichen Lehrplan, und gelten nur innerhalb ihres Ordners. In Dokumenten, die weitergegeben werden, reicht daher die amtliche Quelle.
 - **Lizenz beachten:** Wer Lehrplantext weitergibt, findet die Bedingungen in `DE/<Land>/LIZENZ.md`.
-- **Stand:** Lehrpläne ändern sich. Wenn es auf die aktuelle Fassung ankommt, verweise auf die amtliche Quelle.
+- **Stand:** Lehrpläne ändern sich. Steht im Kopf eine Zeile `Gültigkeit` mit einer kommenden Ablösung, weise darauf hin, wenn sie den gefragten Zeitraum betrifft. Wenn es auf die aktuelle Fassung ankommt, verweise auf die amtliche Quelle.
 
 ## Beispiel
 

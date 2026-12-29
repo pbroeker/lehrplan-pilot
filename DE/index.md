@@ -11,7 +11,8 @@ Die Kürzel sind die amtlichen Länderkürzel. Bei vorhandenen Ländern weiter m
 | BY | Bayern | Gymnasium, Mittelschule, Realschule | amtlicher Wortlaut |
 | BE | Berlin | Jahrgangsstufen-1-10, Oberstufe | eigene Zusammenfassung |
 | BB | Brandenburg | Oberstufe | eigene Zusammenfassung |
-| NW | Nordrhein-Westfalen | Gymnasium | eigene Zusammenfassung |
+| NW | Nordrhein-Westfalen | Gymnasium, Hauptschule, Realschule | eigene Zusammenfassung |
+| SN | Sachsen | Gymnasium, Oberschule | eigene Zusammenfassung |
 | ST | Sachsen-Anhalt | Gymnasium, Sekundarschule | amtlicher Wortlaut |
 
 ## Noch nicht vorhanden
@@ -26,6 +27,5 @@ Die Kürzel sind die amtlichen Länderkürzel. Bei vorhandenen Ländern weiter m
 | NI | Niedersachsen | https://cuvo.nibis.de/cuvo.php |
 | RP | Rheinland-Pfalz | https://bildung.rlp.de/lehrplaene |
 | SL | Saarland | https://www.saarland.de/mbk/DE/portale/bildungsserver/schulen-und-bildungswege/lehrplaene/lehrplaene.allgemeinbildende |
-| SN | Sachsen | https://www.schulportal.sachsen.de/lplandb/ |
 | SH | Schleswig-Holstein | https://fachportal.lernnetz.de/sh/fachanforderungen.html |
 | TH | Thüringen | https://www.schulportal-thueringen.de/lehrplaene |
