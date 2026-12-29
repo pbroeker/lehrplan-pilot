@@ -1,6 +1,7 @@
 ---
 name: lehrplan-pilot
 description: Findet Vorgaben aus deutschen Lehrplänen (Kompetenzen, Inhalte, Stundenzahlen) nach Bundesland, Schulform, Fach und Jahrgangsstufe und liest dabei nur die nötigen Dateien. Verwenden, wenn jemand Unterricht, Stundenentwürfe, Aufgaben, Klassenarbeiten oder Stoffverteilungspläne an einem Lehrplan ausrichtet, nach Lehrplan, Bildungsplan, Kernlehrplan, Fachlehrplan, Rahmenlehrplan oder Kerncurriculum fragt oder wissen will, was in einer Klasse dran ist. Use for German state school curricula.
+license: MIT für Skill und Skripte; Lehrpläne je Land, siehe LIZENZEN.md
 ---
 
 # Lehrplan-Pilot

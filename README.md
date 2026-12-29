@@ -80,6 +80,6 @@ Bitte keine Original-PDFs und kein Material von Schulbuchverlagen einreichen. Wo
 
 ## Lizenz
 
-Die Bedingungen unterscheiden sich je Land, siehe [LIZENZEN.md](LIZENZEN.md).
+Skill und Skripte stehen unter MIT, unsere Zusammenfassungen unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de). Für die Lehrpläne im Wortlaut gelten die Bedingungen des Landes, bei Sachsen-Anhalt CC BY-SA. Alles Nähere steht in [LIZENZEN.md](LIZENZEN.md).
 
 Dies ist ein privates Projekt und kein Angebot der Kultusministerien.

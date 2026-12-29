@@ -205,6 +205,7 @@ def baue_paket(name, titel, quellen):
     skill = skill.replace("nur `lernbereich-05.md`, `-07.md` und `-08.md` lesen", "nur die Zeilen der passenden Themen lesen", 1)
     skill = skill.replace("\n## Ablage\n", zusatz + "\n## Ablage\n", 1)
     inhalt["SKILL.md"] = skill
+    inhalt["LIZENZEN.md"] = (WURZEL / "LIZENZEN.md").read_text(encoding="utf-8")
     inhalt["DE/index.md"] = index_gesamt()
     laender = {q.relative_to(WURZEL).parts[1] for q in quellen}
     laender |= {k for k in vorhandene() if LAENDER[k].get("gemeinsam_mit") in laender}
@@ -231,7 +232,7 @@ def unterordner_namen(pfade):
 
 
 def passt(quellen):
-    return len(plan_dateien(quellen)) + 2 + 2 * len(quellen) <= MAX_DATEIEN
+    return len(plan_dateien(quellen)) + 3 + 2 * len(quellen) <= MAX_DATEIEN
 
 
 def landesgruppen():
