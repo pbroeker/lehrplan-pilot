@@ -11,7 +11,7 @@ Die Kürzel sind die amtlichen Länderkürzel. Bei vorhandenen Ländern weiter m
 | BY | Bayern | Gymnasium, Mittelschule, Realschule | amtlicher Wortlaut |
 | BE | Berlin | Jahrgangsstufen-1-10, Oberstufe | eigene Zusammenfassung |
 | BB | Brandenburg | Oberstufe | eigene Zusammenfassung |
-| NW | Nordrhein-Westfalen | Gymnasium | eigene Zusammenfassung |
+| NW | Nordrhein-Westfalen | Gymnasium, Hauptschule, Realschule | eigene Zusammenfassung |
 | ST | Sachsen-Anhalt | Gymnasium, Sekundarschule | amtlicher Wortlaut |
 
 ## Noch nicht vorhanden

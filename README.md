@@ -15,7 +15,7 @@ Fragen, die damit gehen:
 | ST | Sachsen-Anhalt | amtlicher Wortlaut |
 | BE | Berlin | eigene Zusammenfassung |
 | BB | Brandenburg | eigene Zusammenfassung; mit Berlin gemeinsame Pläne liegen unter `BE`, Oberstufe Deutsch, Englisch und Mathematik fehlen noch |
-| NW | Nordrhein-Westfalen | eigene Zusammenfassung, bisher nur Biologie Gymnasium Sek I |
+| NW | Nordrhein-Westfalen | eigene Zusammenfassung |
 
 Alle Schulformen, Fächer und Jahrgänge stehen in [DE/index.md](DE/index.md) und den Übersichten der Länder. Weitere Länder folgen.
 
