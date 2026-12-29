@@ -4,7 +4,7 @@
 
 - **Gilt für:** Berlin und Brandenburg, Jahrgangsstufen 1 bis 10, alle Schulformen; der Plan gilt für Englisch und 13 weitere moderne Fremdsprachen
 - **Quelle:** Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Moderne Fremdsprachen, 2024; Berlin und Brandenburg
-- **Original:** https://berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/moderne-fremdsprachen-teil-c.pdf
+- **Original:** https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/moderne-fremdsprachen-teil-c.pdf
 - **Updates:** https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/
 - **Gültigkeit:** in Kraft; Brandenburg seit August 2024, Klassen 1 bis 10 seit Schuljahr 2025/26; Berlin seit August 2025, Klassen 9/10 seit Schuljahr 2026/27
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan

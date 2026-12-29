@@ -1,9 +1,12 @@
-# Lernbereich 1: Schwerpunkt Naturwissenschaftliches Arbeiten (ca. 42 Std.) NT5 1.1: Arbeitsmethoden
+# Lernbereich 1: Schwerpunkt Naturwissenschaftliches Arbeiten
 
 - **Gilt für:** Bayern, Gymnasium: Natur und Technik 5
 - **Quelle:** [LehrplanPLUS Bayern](https://www.lehrplanplus.bayern.de/), Staatsinstitut für Schulqualität und Bildungsforschung München (ISB), PDF-Auszug vom 12.08.2026
 - **Art des Textes:** amtlicher Wortlaut; nur die Nummern der einzelnen Punkte sind selbst vergeben
+- **Stunden:** ca. 42 Std.
 - **Wegweiser:** `inhalt.md`
+
+## 1.1 Arbeitsmethoden
 
 **Kompetenzerwartungen**
 
