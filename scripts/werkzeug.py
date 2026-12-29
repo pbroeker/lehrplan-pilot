@@ -16,6 +16,7 @@ from pathlib import Path
 
 WURZEL = Path(__file__).resolve().parent.parent
 LAENDER = json.loads((WURZEL / "scripts/laender.json").read_text(encoding="utf-8"))
+MAX_KOPF = 60  # so viele Zeilen liest die KI im Paket zuerst; die Themenliste muss darin stehen
 MAX_DATEIEN = 200  # claude.ai lehnt ZIP-Dateien mit mehr Dateien ab
 ERLAUBT = re.compile(r"^(inhalt|vorbemerkungen|lernbereich-\d{2})\.md$")
 JAHRGANG = re.compile(r"^(\d{2}(-\d{2})?|EF?|Q\d(-Q\d)?)$")
@@ -151,8 +152,32 @@ def pruefen():
     return 1 if fehler else 0
 
 
-def dateien(quellen):
-    return sorted(f for q in quellen for f in q.rglob("*.md"))
+def zusammengefasst(ordner_pfad):
+    """Alle Dateien eines Plans als ein Text; die Übersicht nennt Zeilen statt nur Dateinamen."""
+    uebersicht = (ordner_pfad / "inhalt.md").read_text(encoding="utf-8").strip().split("\n")
+    kopf = {z for z in uebersicht if z.startswith("- **")}
+    teile, zeile = [], len(uebersicht) + 2
+    bereiche = {}
+    for f in sorted(ordner_pfad.glob("*.md")):
+        if f.name == "inhalt.md":
+            continue
+        text = [z for z in f.read_text(encoding="utf-8").strip().split("\n")
+                if z not in kopf and not z.startswith("- **Wegweiser:**")]
+        bereiche[f.name] = f"Zeilen {zeile}–{zeile + len(text) - 1}"
+        teile += [""] + text
+        zeile += len(text) + 1
+    # Nur Tabellenzeilen ändern, damit die Zeilenzahl der Übersicht gleich bleibt.
+    for i, z in enumerate(uebersicht):
+        if z.startswith("|"):
+            if i >= MAX_KOPF:
+                sys.exit(f"{ordner_pfad}: Themenliste reicht über Zeile {MAX_KOPF} hinaus, MAX_KOPF erhöhen")
+            uebersicht[i] = re.sub(r"`([\w-]+\.md)`", lambda m: bereiche.get(m.group(1), m.group(0)), z)
+    return "\n".join(uebersicht + teile) + "\n"
+
+
+def plan_dateien(quellen):
+    """Eine Datei je Plan; reine Auswahlseiten für Fassungen entfallen, die Übersicht nennt sie."""
+    return sorted(f for q in quellen for f in q.rglob("inhalt.md") if not ordner(f.parent))
 
 
 def baue_paket(name, titel, quellen):
@@ -167,8 +192,17 @@ def baue_paket(name, titel, quellen):
     skill = re.sub(r"^name: .*$", f"name: {name}", skill, count=1, flags=re.M)
     skill = re.sub(r"^description: .*$", lambda _: f"description: {json.dumps(beschreibung, ensure_ascii=False)}",
                    skill, count=1, flags=re.M)
-    zusatz = (f"\n**Dieses Paket enthält nur: {titel}.** Andere vorhandene Lehrpläne gibt es online unter der Adresse im Abschnitt "
-              "„Wenn die Dateien nicht lokal vorliegen“.\n")
+    zusatz = f"""
+**Dieses Paket enthält nur: {titel}.** Andere vorhandene Lehrpläne gibt es online unter der Adresse im Abschnitt „Wenn die Dateien nicht lokal vorliegen“.
+
+**Hier steckt jeder Plan in einer einzigen Datei `inhalt.md`.** Das ändert die Schritte 3 und 4:
+
+- Lies zuerst nur den Anfang: `head -n {MAX_KOPF} …/inhalt.md`. Die Themenliste nennt dort Zeilen statt Dateien.
+- Lies dann nur diese Zeilen, z. B. `sed -n '40,75p' …/inhalt.md`, und nicht die ganze Datei.
+- Bei Fächern mit Fassungen gleich `…/lehrplan/<Fassung>/inhalt.md` öffnen.
+- Bei der Suche `grep -rniE` verwenden, dann siehst du die Zeilennummern.
+"""
+    skill = skill.replace("nur `lernbereich-05.md`, `-07.md` und `-08.md` lesen", "nur die Zeilen der passenden Themen lesen", 1)
     skill = skill.replace("\n## Ablage\n", zusatz + "\n## Ablage\n", 1)
     inhalt["SKILL.md"] = skill
     inhalt["DE/index.md"] = index_gesamt()
@@ -181,8 +215,8 @@ def baue_paket(name, titel, quellen):
                           for q in quellen)]
         inhalt[f"DE/{land}/index.md"] = index_land(land, auswahl)
         inhalt[f"DE/{land}/LIZENZ.md"] = (basis / "LIZENZ.md").read_text(encoding="utf-8")
-    for f in dateien(quellen):
-        inhalt.setdefault(f.relative_to(WURZEL).as_posix(), f.read_text(encoding="utf-8"))
+    for f in plan_dateien(quellen):
+        inhalt[f.relative_to(WURZEL).as_posix()] = zusammengefasst(f.parent)
     if len(inhalt) > MAX_DATEIEN:
         sys.exit(f"{name}: {len(inhalt)} Dateien, erlaubt sind {MAX_DATEIEN}. Bitte weniger Ordner wählen.")
     ziel = WURZEL / "dist" / f"{name}.zip"
@@ -194,6 +228,10 @@ def baue_paket(name, titel, quellen):
 
 def unterordner_namen(pfade):
     return sorted({p.name for pfad in pfade for p in ordner(pfad)})
+
+
+def passt(quellen):
+    return len(plan_dateien(quellen)) + 2 + 2 * len(quellen) <= MAX_DATEIEN
 
 
 def landesgruppen():
@@ -227,17 +265,15 @@ def paket(auswahl):
     for gruppe in landesgruppen():
         name = " und ".join(LAENDER[k]["name"] for k in gruppe)
         kuerzel = "-".join(kurz(k) for k in gruppe)
-        for schulform in unterordner_namen([WURZEL / "DE" / k for k in gruppe]):
-            quellen = [WURZEL / "DE" / k / schulform for k in gruppe]
-            quellen = [q for q in quellen if q.is_dir()]
-            faecher = unterordner_namen(quellen)
-            basis = f"lehrplan-{kuerzel}-{kurz(schulform)}"
-            if len(dateien(quellen)) + 2 + 2 * len(gruppe) <= MAX_DATEIEN:
-                baue_paket(basis, f"{name}, {schulform} ({', '.join(faecher)})", quellen)
-                continue
-            for fach in faecher:
-                baue_paket(f"{basis}-{kurz(fach)}", f"{name}, {schulform}, {fach}",
-                           [q / fach for q in quellen if (q / fach).is_dir()])
+        laender = [WURZEL / "DE" / k for k in gruppe]
+        formen = unterordner_namen(laender)
+        if passt(laender):
+            faecher = unterordner_namen([l / f for l in laender for f in formen if (l / f).is_dir()])
+            baue_paket(f"lehrplan-{kuerzel}", f"{name}: {', '.join(formen)}; Fächer {', '.join(faecher)}", laender)
+            continue
+        for form in formen:  # nur falls ein Land für ein einziges Paket zu groß wird
+            quellen = [l / form for l in laender if (l / form).is_dir()]
+            baue_paket(f"lehrplan-{kuerzel}-{kurz(form)}", f"{name}, {form}", quellen)
     return 0
 
 

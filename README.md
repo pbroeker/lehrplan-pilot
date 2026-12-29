@@ -25,7 +25,7 @@ Wo das Land die Weitergabe erlaubt, steht hier der Wortlaut. Sonst steht hier ei
 
 ### Claude im Browser oder in der App
 
-1. Unter [Releases](https://github.com/pbroeker/lehrplan-pilot/releases/tag/pakete) das ZIP für Land und Schulform herunterladen, bei großen Schulformen je Fach. Nicht „Download ZIP“ auf der Startseite nehmen: claude.ai lehnt ZIP-Dateien mit mehr als 200 Dateien ab.
+1. Unter [Releases](https://github.com/pbroeker/lehrplan-pilot/releases/tag/pakete) das ZIP für dein Bundesland herunterladen, zum Beispiel `lehrplan-by.zip` für Bayern. Berlin und Brandenburg teilen sich `lehrplan-be-bb.zip`. Nicht „Download ZIP“ auf der Startseite nehmen: claude.ai lehnt ZIP-Dateien mit mehr als 200 Dateien ab.
 2. In den Einstellungen unter „Capabilities“ die Codeausführung einschalten.
 3. In der Seitenleiste „Plugins“ öffnen, „Add“ und „Upload plugin“ wählen und das ZIP hochladen. Heißt der Punkt bei dir „Customize“, dann über „Skills“, „+“ und „Upload a skill“.
 
@@ -49,7 +49,7 @@ git clone https://github.com/pbroeker/lehrplan-pilot ~/.agents/skills/lehrplan-p
 
 ### Eigene Auswahl
 
-Wer mehrere Fächer in einem Paket möchte, baut es selbst:
+Ein Paket enthält alle Schulformen und Fächer eines Landes. Wer nur bestimmte Fächer oder mehrere Länder in einem Paket möchte, baut es selbst:
 
 ```bash
 python3 scripts/werkzeug.py paket DE/BY/Realschule/Biologie DE/BY/Realschule/Chemie
@@ -67,6 +67,7 @@ DE/<Land>/<Schulform>/<Fach>/<Jahrgang>/lehrplan/
 - **Land** ist das amtliche Länderkürzel, zum Beispiel `BY` für Bayern, `ST` für Sachsen-Anhalt und `NW` für Nordrhein-Westfalen.
 - **Jahrgang** ist eine Klasse (`08`), eine Spanne (`07-10`) oder eine Phase der Oberstufe (`E`, `Q1-Q4`), je nachdem, wie das Land plant.
 - Gibt es mehrere Fassungen, etwa grundlegendes und erhöhtes Niveau, liegt unter `lehrplan/` je ein Unterordner.
+- In den ZIP-Paketen steckt jeder Plan in einer einzigen `inhalt.md`, weil claude.ai die Zahl der Dateien begrenzt. Die Themenliste nennt dort die Zeilen, die zu lesen sind. Am Text ändert das nichts.
 - Die Nummern der einzelnen Punkte, etwa `B5/6-1-K1`, sind selbst vergeben und nicht amtlich.
 
 ## Mitmachen: ein Land oder Fach ergänzen
