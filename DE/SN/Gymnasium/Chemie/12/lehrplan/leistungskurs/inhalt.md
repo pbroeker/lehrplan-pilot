@@ -4,7 +4,8 @@
 
 - **Gilt für:** Sachsen, Gymnasium: Chemie, Jahrgangsstufe 12, Leistungskurs
 - **Quelle:** Lehrplan Gymnasium, Chemie, 2004/2007/2009/2011/2019/2022/2025; Sächsisches Staatsministerium für Kultus
-- **Original:** https://www.schulportal.sachsen.de/lplandb/
+- **Original:** https://www.schulportal.sachsen.de/lplandb/lehrplan/file/521/lnuYavMOfLLQRd2MlehG
+- **Updates:** https://www.schulportal.sachsen.de/lplandb/
 - **Gültigkeit:** in Kraft seit 01.08.2024 (geprüft am 29.12.2026)
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/SN/Gymnasium/Chemie/12/lehrplan/leistungskurs/`

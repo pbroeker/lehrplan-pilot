@@ -4,7 +4,8 @@
 
 - **Gilt für:** Berlin, gymnasiale Oberstufe, Englisch als fortgeführte Fremdsprache, Qualifikationsphase, Grund- und Leistungskurs
 - **Quelle:** Rahmenlehrplan für die gymnasiale Oberstufe, Teil C Englisch, Fassung 2022, Kapitel 2 bis 6; Senatsverwaltung für Bildung, Jugend und Familie Berlin
-- **Original:** https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/oberstufe/
+- **Original:** https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/rahmenlehrplan-englisch-go-teil-c.pdf
+- **Updates:** https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/oberstufe/
 - **Gültigkeit:** gültig ab 1. August 2014, Fassung 2022 mit neuen Teilen A und B
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/BE/Oberstufe/Englisch/Q1-Q4/lehrplan/`

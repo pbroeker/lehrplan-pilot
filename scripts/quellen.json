@@ -1,0 +1,301 @@
+{
+ "NW/Gymnasium/Biologie": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/g9_bi_klp_-3413_2019_06_23_0.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-i/kernlehrplaene-fuer-das-gymnasium-ab-sj-20192020/biologie-gymnasium"
+ },
+ "NW/Gymnasium/Chemie": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/g9_ch_klp_3415_2019_06_23.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-i/kernlehrplaene-fuer-das-gymnasium-ab-sj-20192020/chemie-gymnasium"
+ },
+ "NW/Gymnasium/Deutsch": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/g9_d_klp_3409_2019_06_23.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-i/kernlehrplaene-fuer-das-gymnasium-ab-sj-20192020/deutsch-gymnasium"
+ },
+ "NW/Gymnasium/Englisch": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/g9_e_klp_3417_2019_06_23.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-i/kernlehrplaene-fuer-das-gymnasium-ab-sj-20192020/englisch-gymnasium"
+ },
+ "NW/Gymnasium/Mathematik": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/g9_m_klp_3401_2019_06_23_0.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/mathematik-gymnasium-si"
+ },
+ "NW/Gymnasium/Physik": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/g9_ph_klp_3411_2019_06_23.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-i/kernlehrplaene-fuer-das-gymnasium-ab-sj-20192020/physik-gymnasium"
+ },
+ "NW/Gymnasium/Wirtschaft-Politik": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/g9_wipo_klp_3429_2019_06_23.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-i/kernlehrplaene-fuer-das-gymnasium-ab-sj-20192020/wirtschaft-politik-gymnasium"
+ },
+ "NW/Gymnasium/Biologie/EF": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/gost_klp_bi_2022_06_07_0.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-ii/kernlehrplaene-fuer-die-gymnasiale-oberstufe-ab-20222023/biologie"
+ },
+ "NW/Gymnasium/Biologie/Q1-Q2": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/gost_klp_bi_2022_06_07_0.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-ii/kernlehrplaene-fuer-die-gymnasiale-oberstufe-ab-20222023/biologie"
+ },
+ "NW/Gymnasium/Chemie/EF": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/gost_klp_ch_2022_06_07.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-ii/kernlehrplaene-fuer-die-gymnasiale-oberstufe-ab-sj-20222023"
+ },
+ "NW/Gymnasium/Chemie/Q1-Q2": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/gost_klp_ch_2022_06_07.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-ii/kernlehrplaene-fuer-die-gymnasiale-oberstufe-ab-sj-20222023"
+ },
+ "NW/Gymnasium/Physik/EF": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/gost_klp_ph_2022_06_07.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-ii/kernlehrplaene-fuer-die-gymnasiale-oberstufe-ab-20222023/physik"
+ },
+ "NW/Gymnasium/Physik/Q1-Q2": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/gost_klp_ph_2022_06_07.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-ii/kernlehrplaene-fuer-die-gymnasiale-oberstufe-ab-20222023/physik"
+ },
+ "NW/Gymnasium/Deutsch/EF": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/gost_klp_d_2023_06_07.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-ii/kernlehrplaene-fuer-die-gymnasiale-oberstufe-neue-klp/deutsch-gymnasiale-oberstufe"
+ },
+ "NW/Gymnasium/Deutsch/Q1-Q2": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/gost_klp_d_2023_06_07.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-ii/kernlehrplaene-fuer-die-gymnasiale-oberstufe-neue-klp/deutsch-gymnasiale-oberstufe"
+ },
+ "NW/Gymnasium/Englisch/EF": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/gost_klp_e_2023_06_07_0.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-ii/kernlehrplaene-fuer-die-gymnasiale-oberstufe-neue-klp/englisch-gymnasiale"
+ },
+ "NW/Gymnasium/Englisch/Q1-Q2": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/gost_klp_e_2023_06_07_0.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-ii/kernlehrplaene-fuer-die-gymnasiale-oberstufe-neue-klp/englisch-gymnasiale"
+ },
+ "NW/Gymnasium/Mathematik/EF": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/gost_klp_m_2023_06_07.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-ii/kernlehrplaene-fuer-die-gymnasiale-oberstufe-ab-20222023/mathematik"
+ },
+ "NW/Gymnasium/Mathematik/Q1-Q2": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/gost_klp_m_2023_06_07.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-ii/kernlehrplaene-fuer-die-gymnasiale-oberstufe-ab-20222023/mathematik"
+ },
+ "NW/Gymnasium/Sozialwissenschaften": {
+  "original": "https://lehrplannavigator.nrw.de/sekundarstufe-ii/kernlehrplaene-fuer-die-gymnasiale-oberstufe-ab-sj-2013"
+ },
+ "NW/Gymnasium/Sozialwissenschaften-Wirtschaft": {
+  "original": "https://lehrplannavigator.nrw.de/sekundarstufe-ii/kernlehrplaene-fuer-die-gymnasiale-oberstufe-ab-sj-2013"
+ },
+ "NW/Realschule/Biologie": {
+  "original": "https://lehrplannavigator.nrw.de/sekundarstufe-i/realschule/biologie-realschule"
+ },
+ "NW/Realschule/Chemie": {
+  "original": "https://lehrplannavigator.nrw.de/sekundarstufe-i/realschule/chemie-realschule"
+ },
+ "NW/Realschule/Physik": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/klp_rs_physik.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-i/realschule"
+ },
+ "NW/Realschule/Deutsch": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/rs_d_klp_2022_06_17_0.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-i/realschule"
+ },
+ "NW/Realschule/Englisch": {
+  "original": "https://lehrplannavigator.nrw.de/sekundarstufe-i/realschule/englisch-neu-ab-20222023-realschule"
+ },
+ "NW/Realschule/Mathematik": {
+  "original": "https://lehrplannavigator.nrw.de/sekundarstufe-i/realschule/mathematik-neu-ab-20222023-realschule"
+ },
+ "NW/Realschule/Wirtschaft": {
+  "original": "https://lehrplannavigator.nrw.de/sekundarstufe-i/realschule/wirtschaft-neu-ab-20202021-realschule"
+ },
+ "NW/Hauptschule/Biologie": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/nw_hs_klp.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-i/kernlehrplaene-fuer-die-hauptschule"
+ },
+ "NW/Hauptschule/Chemie": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/nw_hs_klp.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-i/kernlehrplaene-fuer-die-hauptschule"
+ },
+ "NW/Hauptschule/Physik": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/nw_hs_klp.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-i/kernlehrplaene-fuer-die-hauptschule"
+ },
+ "NW/Hauptschule/Deutsch": {
+  "original": "https://lehrplannavigator.nrw.de/system/files/media/document/file/hs_d_klp_2022_06_17_0.pdf",
+  "updates": "https://lehrplannavigator.nrw.de/sekundarstufe-i/kernlehrplaene-fuer-die-hauptschule"
+ },
+ "NW/Hauptschule/Englisch": {
+  "original": "https://lehrplannavigator.nrw.de/sekundarstufe-i/hauptschule/englisch-neu-ab-20222023-hauptschule"
+ },
+ "NW/Hauptschule/Mathematik": {
+  "original": "https://lehrplannavigator.nrw.de/sekundarstufe-i/hauptschule/mathematik-neu-ab-20222023"
+ },
+ "NW/Hauptschule/Wirtschaft": {
+  "original": "https://lehrplannavigator.nrw.de/sekundarstufe-i/hauptschule/wp-wirtschaft-und-arbeitswelt-neu-ab-20222023"
+ },
+ "NW/Hauptschule/Hauswirtschaft": {
+  "original": "https://lehrplannavigator.nrw.de/sekundarstufe-i/hauptschule/wp-wirtschaft-und-arbeitswelt-neu-ab-20222023"
+ },
+ "NW/Hauptschule/Technik": {
+  "original": "https://lehrplannavigator.nrw.de/sekundarstufe-i/hauptschule/wp-wirtschaft-und-arbeitswelt-neu-ab-20222023"
+ },
+ "SN/Gymnasium/Biologie": {
+  "original": "https://www.schulportal.sachsen.de/lplandb/lehrplan/522",
+  "updates": "https://www.schulportal.sachsen.de/lplandb/"
+ },
+ "SN/Gymnasium/Chemie": {
+  "original": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/521/lnuYavMOfLLQRd2MlehG",
+  "updates": "https://www.schulportal.sachsen.de/lplandb/"
+ },
+ "SN/Gymnasium/Physik": {
+  "original": "https://www.schulportal.sachsen.de/lplandb/lehrplan/523",
+  "updates": "https://www.schulportal.sachsen.de/lplandb/"
+ },
+ "SN/Gymnasium/Mathematik": {
+  "original": "https://www.schulportal.sachsen.de/lplandb/lehrplan/461",
+  "updates": "https://www.schulportal.sachsen.de/lplandb/"
+ },
+ "SN/Gymnasium/Deutsch": {
+  "original": "https://www.schulportal.sachsen.de/lplandb/lehrplan/135",
+  "updates": "https://www.schulportal.sachsen.de/lplandb/"
+ },
+ "SN/Gymnasium/Englisch": {
+  "original": "https://www.schulportal.sachsen.de/lplandb/lehrplan/816",
+  "updates": "https://www.schulportal.sachsen.de/lplandb/"
+ },
+ "SN/Gymnasium/Gemeinschaftskunde-Rechtserziehung-Wirtschaft": {
+  "original": "https://www.schulportal.sachsen.de/lplandb/lehrplan/76",
+  "updates": "https://www.schulportal.sachsen.de/lplandb/"
+ },
+ "SN/Oberschule/Biologie": {
+  "original": "https://www.schulportal.sachsen.de/lplandb/lehrplan/95",
+  "updates": "https://www.schulportal.sachsen.de/lplandb/"
+ },
+ "SN/Oberschule/Chemie": {
+  "original": "https://www.schulportal.sachsen.de/lplandb/lehrplan/126",
+  "updates": "https://www.schulportal.sachsen.de/lplandb/"
+ },
+ "SN/Oberschule/Deutsch": {
+  "original": "https://www.schulportal.sachsen.de/lplandb/lehrplan/106",
+  "updates": "https://www.schulportal.sachsen.de/lplandb/"
+ },
+ "SN/Oberschule/Mathematik": {
+  "original": "https://www.schulportal.sachsen.de/lplandb/lehrplan/67",
+  "updates": "https://www.schulportal.sachsen.de/lplandb/"
+ },
+ "SN/Oberschule/Wirtschaft-Technik-Haushalt-Soziales": {
+  "original": "https://www.schulportal.sachsen.de/lplandb/lehrplan/112",
+  "updates": "https://www.schulportal.sachsen.de/lplandb/"
+ },
+ "SN/Oberschule/Englisch": {
+  "original": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/103/lNNc0Vwg9JUV4ALU7N9q",
+  "updates": "https://www.schulportal.sachsen.de/lplandb/"
+ },
+ "SN/Oberschule/Physik": {
+  "original": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/141/KiXKV8cBpuPsdsCG0EWx",
+  "updates": "https://www.schulportal.sachsen.de/lplandb/"
+ },
+ "ST/Gymnasium/Biologie": {
+  "original": "https://lisa.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MK/LISA/Unterricht/Lehrplaene/Gym/Anpassung_2022/FLP_Biologie_Gym_01082022_swd.pdf",
+  "updates": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien"
+ },
+ "ST/Gymnasium/Chemie": {
+  "original": "https://lisa.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MK/LISA/Unterricht/Lehrplaene/Gym/Anpassung_2022/FLP_Chemie_Gym_01082022_swd.pdf",
+  "updates": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien"
+ },
+ "ST/Gymnasium/Physik": {
+  "original": "https://lisa.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MK/LISA/Unterricht/Lehrplaene/Gym/Anpassung_2022/FLP_Physik_Gym_01082022_swd.pdf",
+  "updates": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien"
+ },
+ "ST/Gymnasium/Deutsch": {
+  "original": "https://lisa.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MK/LISA/Unterricht/Lehrplaene/Gym/Anpassung_2022/FLP_Deutsch_Gym_swd.pdf",
+  "updates": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien"
+ },
+ "ST/Gymnasium/Englisch": {
+  "original": "https://lisa.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MK/LISA/Unterricht/Lehrplaene/Gym/Anpassung_2022/FLP_Englisch_Gym_010822_swd.pdf",
+  "updates": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien"
+ },
+ "ST/Gymnasium/Mathematik": {
+  "original": "https://lisa.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MK/LISA/Unterricht/Lehrplaene/Gym/Anpassung_2022/FLP_Mathe_Gym_010822_swd.pdf",
+  "updates": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien"
+ },
+ "ST/Gymnasium/Wirtschaftslehre": {
+  "original": "https://www.bildung-lsa.de/files/b45de329c361a40a2f0a7211902d5815/FLP_Wirtschaftslehre_010824_LTd.pdf",
+  "updates": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien"
+ },
+ "ST/Sekundarschule/Biologie": {
+  "original": "https://lisa.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MK/LISA/Unterricht/Lehrplaene/Sek/Anpassung/lp_sks_biologie_01_08_2019.pdf",
+  "updates": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien"
+ },
+ "ST/Sekundarschule/Chemie": {
+  "original": "https://lisa.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MK/LISA/Unterricht/Lehrplaene/Sek/Anpassung/lp_sks_chemie_01_08_2019.pdf",
+  "updates": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien"
+ },
+ "ST/Sekundarschule/Physik": {
+  "original": "https://lisa.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MK/LISA/Unterricht/Lehrplaene/Sek/Anpassung/lp_sks_physik_01_08_2019.pdf",
+  "updates": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien"
+ },
+ "ST/Sekundarschule/Deutsch": {
+  "original": "https://lisa.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MK/LISA/Unterricht/Lehrplaene/Sek/Anpassung/lp_sks_deutsch_01_08_2019.pdf",
+  "updates": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien"
+ },
+ "ST/Sekundarschule/Mathematik": {
+  "original": "https://lisa.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MK/LISA/Unterricht/Lehrplaene/Sek/Anpassung/lp_sks_mathe_01_08_2019.pdf",
+  "updates": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien"
+ },
+ "BE/Jahrgangsstufen-1-10/Biologie": {
+  "original": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Biologie_2015_11_10.pdf",
+  "updates": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/"
+ },
+ "BE/Jahrgangsstufen-1-10/Chemie": {
+  "original": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Chemie_2015_11_10.pdf",
+  "updates": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/"
+ },
+ "BE/Jahrgangsstufen-1-10/Physik": {
+  "original": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Physik_2015_11_16.pdf",
+  "updates": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/"
+ },
+ "BE/Jahrgangsstufen-1-10/Deutsch": {
+  "original": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+  "updates": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/"
+ },
+ "BE/Jahrgangsstufen-1-10/Sozialwissenschaften-Wirtschaftswissenschaft": {
+  "original": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Sowi_Wiwi_2015_11_16.pdf",
+  "updates": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/"
+ },
+ "BE/Jahrgangsstufen-1-10/Mathematik": {
+  "original": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/rahmenlehrplan-teil-c_mathe-1-10.pdf",
+  "updates": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/"
+ },
+ "BE/Jahrgangsstufen-1-10/Englisch": {
+  "original": "https://berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/moderne-fremdsprachen-teil-c.pdf",
+  "updates": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/"
+ },
+ "BE/Oberstufe/Biologie": {
+  "original": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/gymnasiale_oberstufe/Materialien_RLP_GOST_Nawi/2021_12_01_RLP_GOST_Teil_C_Biologie.pdf",
+  "updates": "https://bildungsserver.berlin-brandenburg.de/gymnasiale-oberstufe/rahmenlehrplaene-gost-bio-chemie-und-physik"
+ },
+ "BE/Oberstufe/Chemie": {
+  "original": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/gymnasiale_oberstufe/Materialien_RLP_GOST_Nawi/2021_12_01_RLP_GOST_Teil_C_Chemie.pdf",
+  "updates": "https://bildungsserver.berlin-brandenburg.de/gymnasiale-oberstufe/rahmenlehrplaene-gost-bio-chemie-und-physik"
+ },
+ "BE/Oberstufe/Physik": {
+  "original": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/gymnasiale_oberstufe/Materialien_RLP_GOST_Nawi/2021_12_01_RLP_GOST_Teil_C_Physik.pdf",
+  "updates": "https://bildungsserver.berlin-brandenburg.de/gymnasiale-oberstufe/rahmenlehrplaene-gost-bio-chemie-und-physik"
+ },
+ "BE/Oberstufe/Deutsch": {
+  "original": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/rahmenlehrplan-deutsch-go-teil-c.pdf",
+  "updates": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/oberstufe/"
+ },
+ "BE/Oberstufe/Englisch": {
+  "original": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/rahmenlehrplan-englisch-go-teil-c.pdf",
+  "updates": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/oberstufe/"
+ },
+ "BE/Oberstufe/Mathematik": {
+  "original": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/rahmenlehrplan-mathematik_go-teil-c.pdf",
+  "updates": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/oberstufe/"
+ },
+ "BB/Oberstufe/Wirtschaftswissenschaft": {
+  "original": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/gymnasiale_oberstufe/curricula/2022/Teil_C_RLP_GOST_2018_Wirtschaftswissenschaft.pdf",
+  "updates": "https://bildungsserver.berlin-brandenburg.de/curricula-gost-bb"
+ },
+ "BY": {
+  "original": "https://www.lehrplanplus.bayern.de/"
+ }
+}

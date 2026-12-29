@@ -4,7 +4,8 @@
 
 - **Gilt für:** Brandenburg, gymnasiale Oberstufe, Wirtschaftswissenschaft, Qualifikationsphase, Grundkurs
 - **Quelle:** Rahmenlehrplan für die gymnasiale Oberstufe, Teil C Wirtschaftswissenschaft/Wirtschaftswissenschaft (b.), 2022, Kapitel 2 bis 5; Ministerium für Bildung, Jugend und Sport des Landes Brandenburg
-- **Original:** https://bildungsserver.berlin-brandenburg.de/curricula-gost-bb
+- **Original:** https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/gymnasiale_oberstufe/curricula/2022/Teil_C_RLP_GOST_2018_Wirtschaftswissenschaft.pdf
+- **Updates:** https://bildungsserver.berlin-brandenburg.de/curricula-gost-bb
 - **Gültigkeit:** Qualifikationsphase ab Schuljahr 2023/24
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/BB/Oberstufe/Wirtschaftswissenschaft/Q1-Q4/lehrplan/grundkurs/`

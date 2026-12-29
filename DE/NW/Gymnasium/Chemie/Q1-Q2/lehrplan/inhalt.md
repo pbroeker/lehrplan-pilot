@@ -4,7 +4,8 @@
 
 - **Gilt für:** Nordrhein-Westfalen, gymnasiale Oberstufe an Gymnasium und Gesamtschule: Chemie, Qualifikationsphase (Q1 und Q2), Grund- und Leistungskurs
 - **Quelle:** Kernlehrplan für die Sekundarstufe II Gymnasium/Gesamtschule in Nordrhein-Westfalen, Chemie, Heft 4723, 1. Auflage 2022, Kapitel 2.1 und 2.3; Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen
-- **Original:** https://lehrplannavigator.nrw.de/
+- **Original:** https://lehrplannavigator.nrw.de/system/files/media/document/file/gost_klp_ch_2022_06_07.pdf
+- **Updates:** https://lehrplannavigator.nrw.de/sekundarstufe-ii/kernlehrplaene-fuer-die-gymnasiale-oberstufe-ab-sj-20222023
 - **Gültigkeit:** gültig für die Oberstufe ab Schuljahr 2022/23, aufsteigend; ab 01.08.2027 löst ein neuer Kernlehrplan ihn von der Einführungsphase an schrittweise ab (geprüft am 29.12.2026)
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/NW/Gymnasium/Chemie/Q1-Q2/lehrplan/`

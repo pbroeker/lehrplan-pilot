@@ -4,7 +4,8 @@
 
 - **Gilt für:** Sachsen, Oberschule: Wirtschaft-Technik-Haushalt/Soziales, Klassenstufe 8
 - **Quelle:** Lehrplan Oberschule, Wirtschaft-Technik-Haushalt/Soziales, 2004/2009/2019; Sächsisches Staatsministerium für Kultus
-- **Original:** https://www.schulportal.sachsen.de/lplandb/
+- **Original:** https://www.schulportal.sachsen.de/lplandb/lehrplan/112
+- **Updates:** https://www.schulportal.sachsen.de/lplandb/
 - **Gültigkeit:** in Kraft seit 01.08.2019 (geprüft am 29.12.2026)
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/SN/Oberschule/Wirtschaft-Technik-Haushalt-Soziales/08/lehrplan/`

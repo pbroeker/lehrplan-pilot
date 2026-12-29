@@ -4,7 +4,8 @@
 
 - **Gilt für:** Nordrhein-Westfalen, Gymnasium: Deutsch nach der Erprobungsstufe bis zum Ende der Sekundarstufe I (erste und zweite Stufe)
 - **Quelle:** Kernlehrplan für die Sekundarstufe I Gymnasium in Nordrhein-Westfalen, Deutsch, Heft 3409, 1. Auflage 2019, Kapitel 2.3 und 3; Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen
-- **Original:** https://lehrplannavigator.nrw.de/
+- **Original:** https://lehrplannavigator.nrw.de/system/files/media/document/file/g9_d_klp_3409_2019_06_23.pdf
+- **Updates:** https://lehrplannavigator.nrw.de/sekundarstufe-i/kernlehrplaene-fuer-das-gymnasium-ab-sj-20192020/deutsch-gymnasium
 - **Gültigkeit:** in Kraft seit 01.08.2019, aufsteigend ab Klasse 5 und 6 (geprüft am 29.12.2026)
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/NW/Gymnasium/Deutsch/07-10/lehrplan/`

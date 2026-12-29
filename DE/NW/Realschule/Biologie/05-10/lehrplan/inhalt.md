@@ -4,7 +4,7 @@
 
 - **Gilt für:** Nordrhein-Westfalen, Realschule: Biologie bis zum Ende der Klasse 10
 - **Quelle:** Kernlehrplan für die Realschule in Nordrhein-Westfalen, Biologie, Heft 3309, 1. Auflage 2011, Kapitel 2.2 und 2.3; Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen
-- **Original:** https://lehrplannavigator.nrw.de/
+- **Original:** https://lehrplannavigator.nrw.de/sekundarstufe-i/realschule/biologie-realschule
 - **Gültigkeit:** in Kraft (Erlass vom 28.06.2011) (geprüft am 29.12.2026)
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/NW/Realschule/Biologie/05-10/lehrplan/`

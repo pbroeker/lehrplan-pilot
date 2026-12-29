@@ -4,7 +4,8 @@
 
 - **Gilt für:** Berlin, Wahlpflichtfach Sozialwissenschaften/Wirtschaftswissenschaft, Jahrgangsstufen 9 und 10
 - **Quelle:** Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Sozialwissenschaften/Wirtschaftswissenschaft, Wahlpflichtfach; Regelungen zu den Niveaustufen nur für Berlin
-- **Original:** https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/
+- **Original:** https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Sowi_Wiwi_2015_11_16.pdf
+- **Updates:** https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/
 - **Gültigkeit:** Fassung aus den Projektunterlagen, im PDF ohne Datum; vor dem Zitieren auf der verlinkten Seite prüfen
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/BE/Jahrgangsstufen-1-10/Sozialwissenschaften-Wirtschaftswissenschaft/09-10/lehrplan/`

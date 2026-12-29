@@ -4,7 +4,8 @@
 
 - **Gilt für:** Nordrhein-Westfalen, gymnasiale Oberstufe an Gymnasium und Gesamtschule: Mathematik, Qualifikationsphase (Q1 und Q2), Leistungskurs
 - **Quelle:** Kernlehrplan für die Sekundarstufe II Gymnasium/Gesamtschule in Nordrhein-Westfalen, Mathematik, Heft 4720, Runderlass vom 24.05.2023, Kapitel 2.2 und 2.4; Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen
-- **Original:** https://lehrplannavigator.nrw.de/
+- **Original:** https://lehrplannavigator.nrw.de/system/files/media/document/file/gost_klp_m_2023_06_07.pdf
+- **Updates:** https://lehrplannavigator.nrw.de/sekundarstufe-ii/kernlehrplaene-fuer-die-gymnasiale-oberstufe-ab-20222023/mathematik
 - **Gültigkeit:** gültig für die Oberstufe ab Schuljahr 2023/24, aufsteigend; ab 01.08.2027 löst ein neuer Kernlehrplan ihn von der Einführungsphase an schrittweise ab (geprüft am 29.12.2026)
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/NW/Gymnasium/Mathematik/Q1-Q2/lehrplan/leistungskurs/`

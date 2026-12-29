@@ -4,7 +4,8 @@
 
 - **Gilt für:** Sachsen, Gymnasium: Englisch, Klassenstufen 7 und 8
 - **Quelle:** Lehrplan Gymnasium, Englisch, 2004/2007/2009/2011/2019/2022; Sächsisches Staatsministerium für Kultus
-- **Original:** https://www.schulportal.sachsen.de/lplandb/
+- **Original:** https://www.schulportal.sachsen.de/lplandb/lehrplan/816
+- **Updates:** https://www.schulportal.sachsen.de/lplandb/
 - **Gültigkeit:** in Kraft seit 01.08.2023 (geprüft am 29.12.2026)
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/SN/Gymnasium/Englisch/07-08/lehrplan/`

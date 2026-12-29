@@ -4,6 +4,8 @@
 
 - **Gilt für:** Sachsen-Anhalt, Gymnasium: Wirtschaftslehre 10
 - **Quelle:** Fachlehrplan Wirtschaftslehre Gymnasium, Stand 01.08.2024, Kapitel 3.3; Ministerium für Bildung des Landes Sachsen-Anhalt; [Bildungsserver Sachsen-Anhalt](http://www.bildung-lsa.de)
+- **Original:** https://www.bildung-lsa.de/files/b45de329c361a40a2f0a7211902d5815/FLP_Wirtschaftslehre_010824_LTd.pdf
+- **Updates:** https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien
 - **Lizenz:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de); Änderungen: Umwandlung in Markdown, Nummern der einzelnen Punkte ergänzt
 - **Art des Textes:** amtlicher Wortlaut; nur die Nummern der einzelnen Punkte sind selbst vergeben
 - **Ablage:** `DE/ST/Gymnasium/Wirtschaftslehre/10/lehrplan/`

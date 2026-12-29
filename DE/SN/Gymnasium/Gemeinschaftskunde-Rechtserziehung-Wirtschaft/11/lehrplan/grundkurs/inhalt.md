@@ -4,7 +4,8 @@
 
 - **Gilt für:** Sachsen, Gymnasium: Gemeinschaftskunde/Rechtserziehung/Wirtschaft, Jahrgangsstufe 11, Grundkurs
 - **Quelle:** Lehrplan Gymnasium, Gemeinschaftskunde/Rechtserziehung/Wirtschaft; Sächsisches Staatsministerium für Kultus
-- **Original:** https://www.schulportal.sachsen.de/lplandb/
+- **Original:** https://www.schulportal.sachsen.de/lplandb/lehrplan/76
+- **Updates:** https://www.schulportal.sachsen.de/lplandb/
 - **Gültigkeit:** in Kraft seit 01.08.2022 (geprüft am 29.12.2026)
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/SN/Gymnasium/Gemeinschaftskunde-Rechtserziehung-Wirtschaft/11/lehrplan/grundkurs/`

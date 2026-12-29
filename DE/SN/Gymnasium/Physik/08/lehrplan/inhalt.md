@@ -4,7 +4,8 @@
 
 - **Gilt für:** Sachsen, Gymnasium: Physik, Klassenstufe 8
 - **Quelle:** Lehrplan Gymnasium, Physik, 2004/2007/2009/2011/2019/2022/2025/2026; Sächsisches Staatsministerium für Kultus
-- **Original:** https://www.schulportal.sachsen.de/lplandb/
+- **Original:** https://www.schulportal.sachsen.de/lplandb/lehrplan/523
+- **Updates:** https://www.schulportal.sachsen.de/lplandb/
 - **Gültigkeit:** in Kraft seit 01.08.2025 (geprüft am 29.12.2026)
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/SN/Gymnasium/Physik/08/lehrplan/`

@@ -4,7 +4,7 @@
 
 - **Gilt für:** Nordrhein-Westfalen, Realschule: Mathematik 7/8
 - **Quelle:** Kernlehrplan für die Sekundarstufe I Realschule in Nordrhein-Westfalen, Mathematik, Heft 3302, 1. Auflage 2022, Kapitel 2.2 und 2.4; Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen
-- **Original:** https://lehrplannavigator.nrw.de/
+- **Original:** https://lehrplannavigator.nrw.de/sekundarstufe-i/realschule/mathematik-neu-ab-20222023-realschule
 - **Gültigkeit:** in Kraft seit 01.08.2022, aufsteigend ab Klasse 5 (geprüft am 29.12.2026)
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/NW/Realschule/Mathematik/07-08/lehrplan/`

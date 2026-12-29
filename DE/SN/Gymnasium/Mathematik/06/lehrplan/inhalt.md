@@ -4,7 +4,8 @@
 
 - **Gilt für:** Sachsen, Gymnasium: Mathematik, Klassenstufe 6
 - **Quelle:** Lehrplan Gymnasium, Mathematik, 2004/2009/2011/2013/2019/2021; Sächsisches Staatsministerium für Kultus
-- **Original:** https://www.schulportal.sachsen.de/lplandb/
+- **Original:** https://www.schulportal.sachsen.de/lplandb/lehrplan/461
+- **Updates:** https://www.schulportal.sachsen.de/lplandb/
 - **Gültigkeit:** in Kraft seit 01.08.2021 (geprüft am 29.12.2026)
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/SN/Gymnasium/Mathematik/06/lehrplan/`

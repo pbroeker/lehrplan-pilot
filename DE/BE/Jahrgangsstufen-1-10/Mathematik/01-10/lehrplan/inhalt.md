@@ -4,7 +4,8 @@
 
 - **Gilt für:** Berlin und Brandenburg, Mathematik, Jahrgangsstufen 1 bis 10, alle Schulformen
 - **Quelle:** Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Mathematik, Neufassung 2023; Berlin und Brandenburg
-- **Original:** https://bildungsserver.berlin-brandenburg.de/mathematik
+- **Original:** https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/rahmenlehrplan-teil-c_mathe-1-10.pdf
+- **Updates:** https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/
 - **Gültigkeit:** in Kraft, Neufassung 2023; für die Klassen 1 bis 10 gültig in Brandenburg seit Schuljahr 2024/25, in Berlin seit 2025/26
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/BE/Jahrgangsstufen-1-10/Mathematik/01-10/lehrplan/`

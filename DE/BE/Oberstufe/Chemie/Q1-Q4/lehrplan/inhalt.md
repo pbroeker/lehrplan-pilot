@@ -4,7 +4,8 @@
 
 - **Gilt für:** Berlin und Brandenburg, gymnasiale Oberstufe, Chemie, Qualifikationsphase, Grund- und Leistungskurs
 - **Quelle:** Rahmenlehrplan für die gymnasiale Oberstufe, Teil C Chemie, 2021, Kapitel 2 und 3.2; Senatsverwaltung für Bildung, Jugend und Familie Berlin und Ministerium für Bildung, Jugend und Sport Brandenburg
-- **Original:** https://bildungsserver.berlin-brandenburg.de/gymnasiale-oberstufe/rahmenlehrplaene-gost-bio-chemie-und-physik
+- **Original:** https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/gymnasiale_oberstufe/Materialien_RLP_GOST_Nawi/2021_12_01_RLP_GOST_Teil_C_Chemie.pdf
+- **Updates:** https://bildungsserver.berlin-brandenburg.de/gymnasiale-oberstufe/rahmenlehrplaene-gost-bio-chemie-und-physik
 - **Gültigkeit:** Qualifikationsphase ab Schuljahr 2023/24
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/BE/Oberstufe/Chemie/Q1-Q4/lehrplan/`
