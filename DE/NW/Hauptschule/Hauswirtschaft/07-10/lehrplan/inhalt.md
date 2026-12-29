@@ -4,7 +4,7 @@
 
 - **Gilt für:** Nordrhein-Westfalen, Hauptschule: Wahlpflichtfach Wirtschaft und Arbeitswelt, Teil Hauswirtschaft, Klasse 7 bis 10
 - **Quelle:** Kernlehrplan für die Sekundarstufe I Hauptschule in Nordrhein-Westfalen, Wahlpflichtfach Wirtschaft und Arbeitswelt, Heft 32151, 1. Auflage 2022, Abschnitt B (Kapitel 2.3 und 2.4); Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen
-- **Original:** https://lehrplannavigator.nrw.de/
+- **Original:** https://lehrplannavigator.nrw.de/sekundarstufe-i/hauptschule/wp-wirtschaft-und-arbeitswelt-neu-ab-20222023
 - **Gültigkeit:** in Kraft seit 01.08.2022, aufsteigend ab Klasse 7 (geprüft am 29.12.2026)
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/NW/Hauptschule/Hauswirtschaft/07-10/lehrplan/`

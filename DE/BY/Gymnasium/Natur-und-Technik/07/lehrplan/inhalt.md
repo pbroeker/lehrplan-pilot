@@ -4,6 +4,7 @@
 
 - **Gilt für:** Bayern, Gymnasium: Natur und Technik 7
 - **Quelle:** [LehrplanPLUS Bayern](https://www.lehrplanplus.bayern.de/), Staatsinstitut für Schulqualität und Bildungsforschung München (ISB), PDF-Auszug vom 12.08.2026
+- **Original:** https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/7/nt_gym
 - **Art des Textes:** amtlicher Wortlaut; nur die Nummern der einzelnen Punkte sind selbst vergeben
 - **Ablage:** `DE/BY/Gymnasium/Natur-und-Technik/07/lehrplan/`
 

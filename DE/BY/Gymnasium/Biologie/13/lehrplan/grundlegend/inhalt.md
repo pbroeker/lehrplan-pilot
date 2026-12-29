@@ -4,6 +4,7 @@
 
 - **Gilt für:** Bayern, Gymnasium: Biologie 13 (grundlegendes Anforderungsniveau)
 - **Quelle:** [LehrplanPLUS Bayern](https://www.lehrplanplus.bayern.de/), Staatsinstitut für Schulqualität und Bildungsforschung München (ISB), PDF-Auszug vom 09.08.2026
+- **Original:** https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/biologie/grundlegend
 - **Art des Textes:** amtlicher Wortlaut; nur die Nummern der einzelnen Punkte sind selbst vergeben
 - **Ablage:** `DE/BY/Gymnasium/Biologie/13/lehrplan/grundlegend/`
 

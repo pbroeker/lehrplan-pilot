@@ -4,6 +4,7 @@
 
 - **Gilt für:** Bayern, Realschule: Deutsch 8
 - **Quelle:** [LehrplanPLUS Bayern](https://www.lehrplanplus.bayern.de/), Staatsinstitut für Schulqualität und Bildungsforschung München (ISB), PDF-Auszug vom 13.08.2026
+- **Original:** https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/8/deutsch
 - **Art des Textes:** amtlicher Wortlaut; nur die Nummern der einzelnen Punkte sind selbst vergeben
 - **Ablage:** `DE/BY/Realschule/Deutsch/08/lehrplan/`
 

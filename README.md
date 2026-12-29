@@ -71,11 +71,16 @@ DE/<Land>/<Schulform>/<Fach>/<Jahrgang>/lehrplan/
 - In den ZIP-Paketen steckt jeder Plan in einer einzigen `inhalt.md`, weil claude.ai die Zahl der Dateien begrenzt. Die Themenliste nennt dort die Zeilen, die zu lesen sind. Am Text ändert das nichts.
 - Die Nummern der einzelnen Punkte, etwa `B5/6-1-K1`, sind selbst vergeben und nicht amtlich.
 
+## Woher die Texte kommen und wie sie aktuell bleiben
+
+Jede `inhalt.md` nennt unter `Original` den Link zur amtlichen Quelle, möglichst direkt zum Lehrplan. Unter `Updates` steht, wo das Land neue Fassungen veröffentlicht. Alle Links werden an einer Stelle gepflegt, in [scripts/quellen.json](scripts/quellen.json).
+
 ## Mitmachen: ein Land oder Fach ergänzen
 
 1. Dateien nach dem Aufbau oben ablegen, dazu `DE/<Land>/LIZENZ.md`, und das Land in [LIZENZEN.md](LIZENZEN.md) und der Tabelle oben eintragen.
 2. In jeder Datei `Quelle` und `Art des Textes` angeben.
-3. Ausführen: `python3 scripts/werkzeug.py index` und `python3 scripts/werkzeug.py pruefen`.
+3. Den Link zum amtlichen Lehrplan in [scripts/quellen.json](scripts/quellen.json) eintragen.
+4. Ausführen: `python3 scripts/werkzeug.py quellen`, dann `index` und `pruefen`.
 
 Bitte keine Original-PDFs und kein Material von Schulbuchverlagen einreichen. Wortlaut geht nur, wenn die Erlaubnis belegt ist. Welche Länder das betrifft, steht in [scripts/laender.json](scripts/laender.json).
 

@@ -4,7 +4,8 @@
 
 - **Gilt für:** Nordrhein-Westfalen, Hauptschule: Deutsch 7/8
 - **Quelle:** Kernlehrplan für die Sekundarstufe I Hauptschule in Nordrhein-Westfalen, Deutsch, Heft 3201, 1. Auflage 2022, Kapitel 2.3 und 3; Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen
-- **Original:** https://lehrplannavigator.nrw.de/
+- **Original:** https://lehrplannavigator.nrw.de/system/files/media/document/file/hs_d_klp_2022_06_17_0.pdf
+- **Updates:** https://lehrplannavigator.nrw.de/sekundarstufe-i/kernlehrplaene-fuer-die-hauptschule
 - **Gültigkeit:** in Kraft seit 01.08.2022, aufsteigend ab Klasse 5 (geprüft am 29.12.2026)
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/NW/Hauptschule/Deutsch/07-08/lehrplan/`

@@ -4,6 +4,7 @@
 
 - **Gilt für:** Bayern, Mittelschule: Mathematik 6
 - **Quelle:** [LehrplanPLUS Bayern](https://www.lehrplanplus.bayern.de/), Staatsinstitut für Schulqualität und Bildungsforschung München (ISB), PDF-Auszug vom 09.08.2026
+- **Original:** https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/6/mathematik
 - **Art des Textes:** amtlicher Wortlaut; nur die Nummern der einzelnen Punkte sind selbst vergeben
 - **Formeln:** Im PDF fehlende Formeln sind nach der Webseite ergänzt
 - **Ablage:** `DE/BY/Mittelschule/Mathematik/06/lehrplan/`

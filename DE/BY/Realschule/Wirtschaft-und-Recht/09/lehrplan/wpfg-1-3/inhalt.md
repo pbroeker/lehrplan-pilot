@@ -4,6 +4,7 @@
 
 - **Gilt für:** Bayern, Realschule: Wirtschaft und Recht 9 (I/III)
 - **Quelle:** [LehrplanPLUS Bayern](https://www.lehrplanplus.bayern.de/), Staatsinstitut für Schulqualität und Bildungsforschung München (ISB), PDF-Auszug vom 13.08.2026
+- **Original:** https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/9/wirtschaft-und-recht/wpfg1-3
 - **Art des Textes:** amtlicher Wortlaut; nur die Nummern der einzelnen Punkte sind selbst vergeben
 - **Ablage:** `DE/BY/Realschule/Wirtschaft-und-Recht/09/lehrplan/wpfg-1-3/`
 

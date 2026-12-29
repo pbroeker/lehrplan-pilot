@@ -4,7 +4,8 @@
 
 - **Gilt für:** Sachsen, Gymnasium: Biologie, Jahrgangsstufe 11, Grundkurs
 - **Quelle:** Lehrplan Gymnasium, Biologie, 2004/2007/2009/2011/2017/2019/2022/2025; Sächsisches Staatsministerium für Kultus
-- **Original:** https://www.schulportal.sachsen.de/lplandb/
+- **Original:** https://www.schulportal.sachsen.de/lplandb/lehrplan/522
+- **Updates:** https://www.schulportal.sachsen.de/lplandb/
 - **Gültigkeit:** in Kraft seit 01.08.2023 (geprüft am 29.12.2026)
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/SN/Gymnasium/Biologie/11/lehrplan/grundkurs/`

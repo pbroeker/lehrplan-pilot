@@ -4,8 +4,9 @@
 
 - **Gilt für:** Sachsen, Oberschule: Physik, Klassenstufe 10, Realschulbildungsgang
 - **Quelle:** Lehrplan Oberschule, Physik, 2004/2009/2019; Sächsisches Staatsministerium für Kultus
-- **Original:** https://www.schulportal.sachsen.de/lplandb/
-- **Gültigkeit:** in Kraft seit 01.08.2019 (geprüft am 29.12.2026)
+- **Original:** https://www.schulportal.sachsen.de/lplandb/lehrplan/file/141/KiXKV8cBpuPsdsCG0EWx
+- **Updates:** https://www.schulportal.sachsen.de/lplandb/
+- **Gültigkeit:** Fassung von 2019; seit 01.08.2025 gilt eine überarbeitete Fassung, die hier noch nicht eingearbeitet ist (geprüft am 29.12.2026)
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/SN/Oberschule/Physik/10/lehrplan/realschulbildungsgang/`
 

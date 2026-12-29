@@ -2,6 +2,7 @@
 """Pflege des Lehrplan-Pilot. Braucht nur Python ab 3.9.
 
   python3 scripts/werkzeug.py index     Übersichten DE/index.md und DE/<Land>/index.md neu schreiben
+  python3 scripts/werkzeug.py quellen   Quellenlinks aus scripts/quellen.json in alle inhalt.md eintragen
   python3 scripts/werkzeug.py pruefen   Struktur, Quellenangaben und Übersichten prüfen
   python3 scripts/werkzeug.py paket     ZIP-Dateien zum Hochladen in dist/ bauen
   python3 scripts/werkzeug.py paket DE/ST/Gymnasium/Biologie DE/ST/Gymnasium/Chemie
@@ -18,6 +19,7 @@ WURZEL = Path(__file__).resolve().parent.parent
 LAENDER = json.loads((WURZEL / "scripts/laender.json").read_text(encoding="utf-8"))
 MAX_KOPF = 60  # so viele Zeilen liest die KI im Paket zuerst; die Themenliste muss darin stehen
 MAX_DATEIEN = 200  # claude.ai lehnt ZIP-Dateien mit mehr Dateien ab
+QUELLEN = json.loads((WURZEL / "scripts/quellen.json").read_text(encoding="utf-8"))
 ERLAUBT = re.compile(r"^(inhalt|vorbemerkungen|lernbereich-\d{2})\.md$")
 JAHRGANG = re.compile(r"^(\d{2}(-\d{2})?|EF?|Q\d(-Q\d)?)$")
 ART = {"wortlaut": "amtlicher Wortlaut", "zusammenfassung": "eigene Zusammenfassung"}
@@ -96,6 +98,36 @@ def uebersichten():
     return ziel
 
 
+def quelle_fuer(pfad):
+    """Der längste passende Ordner in quellen.json gilt, z. B. NW/Gymnasium/Biologie/EF vor NW/Gymnasium/Biologie."""
+    teile = [t for t in pfad.relative_to(WURZEL / "DE").parts[:-1] if t != "lehrplan"]
+    for n in range(len(teile), 0, -1):
+        if "/".join(teile[:n]) in QUELLEN:
+            return QUELLEN["/".join(teile[:n])]
+    return None
+
+
+def quellen_eintragen():
+    for datei in sorted((WURZEL / "DE").rglob("lehrplan/**/inhalt.md")):
+        quelle = quelle_fuer(datei)
+        if not quelle:
+            continue
+        neu = [f"- **Original:** {quelle['original']}"]
+        if "updates" in quelle:
+            neu.append(f"- **Updates:** {quelle['updates']}")
+        zeilen = [z for z in datei.read_text(encoding="utf-8").split("\n")
+                  if not z.startswith(("- **Original:**", "- **Updates:**"))]
+        nach = [i for i, z in enumerate(zeilen) if z.startswith("- **Quelle:**")]
+        if nach:
+            zeilen[nach[0] + 1:nach[0] + 1] = neu
+        else:  # Auswahlseite für Fassungen: Links vor die Tabelle
+            i = next(i for i, z in enumerate(zeilen) if z.startswith("|"))
+            zeilen[i:i] = neu + [""]
+        text = re.sub(r"\n{3,}", "\n\n", "\n".join(zeilen))
+        datei.write_text(text, encoding="utf-8")
+    return 0
+
+
 def pruefen():
     fehler = []
 
@@ -121,6 +153,8 @@ def pruefen():
             text = datei.read_text(encoding="utf-8")
             unterordner = ordner(datei.parent)
             if teile[-1] == "inhalt.md":
+                if not re.search(r"^- \*\*Original:\*\* https?://\S+$", text, re.M):
+                    melde(datei, "Zeile Original mit Link zur Quelle fehlt")
                 for name in re.findall(r"\| `([^`]+)` \|", text):
                     if not (datei.parent / name).exists():
                         melde(datei, f"verweist auf fehlende Datei {name}")
@@ -285,6 +319,8 @@ def main():
             pfad.write_text(text, encoding="utf-8")
             print(pfad.relative_to(WURZEL))
         return 0
+    if befehl == "quellen":
+        return quellen_eintragen()
     if befehl == "pruefen":
         return pruefen()
     if befehl == "paket":

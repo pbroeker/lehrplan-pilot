@@ -3,6 +3,8 @@
 Hier gibt es mehrere Fassungen. Zuerst die passende wählen, dann dort `inhalt.md` lesen.
 
 - **Quelle:** Kernlehrplan für die Sekundarstufe II Gymnasium/Gesamtschule in Nordrhein-Westfalen, Deutsch, Heft 4701, Runderlass vom 24.05.2023, Kapitel 2.3, 3 und 4; Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen
+- **Original:** https://lehrplannavigator.nrw.de/system/files/media/document/file/gost_klp_d_2023_06_07.pdf
+- **Updates:** https://lehrplannavigator.nrw.de/sekundarstufe-ii/kernlehrplaene-fuer-die-gymnasiale-oberstufe-neue-klp/deutsch-gymnasiale-oberstufe
 
 | Fassung | Ordner |
 |---|---|

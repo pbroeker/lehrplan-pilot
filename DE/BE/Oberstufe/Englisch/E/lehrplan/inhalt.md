@@ -4,7 +4,8 @@
 
 - **Gilt für:** Berlin, Englisch, Einführungsphase der gymnasialen Oberstufe
 - **Quelle:** Rahmenlehrplan für die gymnasiale Oberstufe, Teil C Englisch, Fassung 2022, Kapitel „Einführungsphase“ und 3.1; Senatsverwaltung für Bildung, Jugend und Familie Berlin
-- **Original:** https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/oberstufe/
+- **Original:** https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/rahmenlehrplan-englisch-go-teil-c.pdf
+- **Updates:** https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/oberstufe/
 - **Gültigkeit:** gültig ab 1. August 2014, Fassung 2022 mit neuen Teilen A und B
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/BE/Oberstufe/Englisch/E/lehrplan/`

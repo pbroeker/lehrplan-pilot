@@ -4,6 +4,8 @@
 
 - **Gilt für:** Sachsen-Anhalt, Gymnasium: Englisch 7/8
 - **Quelle:** Fachlehrplan Englisch Gymnasium, Stand 01.08.2022, Kapitel 3.2; Ministerium für Bildung des Landes Sachsen-Anhalt; [Landesportal Sachsen-Anhalt](http://www.lisa.sachsen-anhalt.de)
+- **Original:** https://lisa.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MK/LISA/Unterricht/Lehrplaene/Gym/Anpassung_2022/FLP_Englisch_Gym_010822_swd.pdf
+- **Updates:** https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien
 - **Lizenz:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de); Änderungen: Umwandlung in Markdown, Nummern der einzelnen Punkte ergänzt
 - **Art des Textes:** amtlicher Wortlaut; nur die Nummern der einzelnen Punkte sind selbst vergeben
 - **Ablage:** `DE/ST/Gymnasium/Englisch/07-08/lehrplan/`

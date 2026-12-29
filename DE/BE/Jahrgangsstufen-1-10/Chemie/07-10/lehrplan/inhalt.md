@@ -5,6 +5,7 @@
 - **Gilt für:** Berlin und Brandenburg, Chemie, Jahrgangsstufen 7 bis 10, alle Schulformen der Sekundarstufe I
 - **Quelle:** Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Chemie, amtliche Fassung 2015; Berlin und Brandenburg
 - **Original:** https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Chemie_2015_11_10.pdf
+- **Updates:** https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/
 - **Gültigkeit:** in Kraft; eine Neufassung ist in Arbeit und soll bis Sommer 2027 kommen (geprüft am 29.12.2026)
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/BE/Jahrgangsstufen-1-10/Chemie/07-10/lehrplan/`

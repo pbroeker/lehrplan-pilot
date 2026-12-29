@@ -4,7 +4,7 @@
 
 - **Gilt für:** Nordrhein-Westfalen, gymnasiale Oberstufe an Gymnasium und Gesamtschule: Sozialwissenschaften/Wirtschaft, Einführungsphase (EF)
 - **Quelle:** Kernlehrplan für die Sekundarstufe II Gymnasium/Gesamtschule in Nordrhein-Westfalen, Sozialwissenschaften und Sozialwissenschaften/Wirtschaft, Heft 4717, 1. Auflage 2014, Kapitel 2.4; Ministerium für Schule und Weiterbildung des Landes Nordrhein-Westfalen
-- **Original:** https://lehrplannavigator.nrw.de/
+- **Original:** https://lehrplannavigator.nrw.de/sekundarstufe-ii/kernlehrplaene-fuer-die-gymnasiale-oberstufe-ab-sj-2013
 - **Gültigkeit:** gültig für die Oberstufe ab 01.08.2014, aufsteigend; ab 01.08.2027 löst ein neuer Kernlehrplan ihn von der Einführungsphase an schrittweise ab (geprüft am 29.12.2026)
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
 - **Ablage:** `DE/NW/Gymnasium/Sozialwissenschaften-Wirtschaft/EF/lehrplan/`
