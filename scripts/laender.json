@@ -1,0 +1,18 @@
+{
+  "BW": {"name": "Baden-Württemberg", "art": "zusammenfassung", "quelle": "https://www.bildungsplaene-bw.de/,Lde/Startseite"},
+  "BY": {"name": "Bayern", "art": "wortlaut", "quelle": "https://www.lehrplanplus.bayern.de/"},
+  "BE": {"name": "Berlin", "art": "zusammenfassung", "quelle": "https://bildungsserver.berlin-brandenburg.de/unterricht/rahmenlehrplaene/"},
+  "BB": {"name": "Brandenburg", "art": "zusammenfassung", "quelle": "https://bildungsserver.berlin-brandenburg.de/unterricht/rahmenlehrplaene/"},
+  "HB": {"name": "Bremen", "art": "zusammenfassung", "quelle": "https://www.lis.bremen.de/schulqualitaet/bildungsplaene-21942"},
+  "HH": {"name": "Hamburg", "art": "zusammenfassung", "quelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/schulbehoerde/veroeffentlichungen/bildungsplaene/"},
+  "HE": {"name": "Hessen", "art": "zusammenfassung", "quelle": "https://kultus.hessen.de/Unterricht/Kerncurricula-und-Lehrplaene/Kerncurricula"},
+  "MV": {"name": "Mecklenburg-Vorpommern", "art": "zusammenfassung", "quelle": "https://www.bildung-mv.de/unterricht/rahmenplaene/"},
+  "NI": {"name": "Niedersachsen", "art": "zusammenfassung", "quelle": "https://cuvo.nibis.de/cuvo.php"},
+  "NW": {"name": "Nordrhein-Westfalen", "art": "zusammenfassung", "quelle": "https://www.schulentwicklung.nrw.de/lehrplaene/"},
+  "RP": {"name": "Rheinland-Pfalz", "art": "zusammenfassung", "quelle": "https://bildung.rlp.de/lehrplaene"},
+  "SL": {"name": "Saarland", "art": "zusammenfassung", "quelle": "https://www.saarland.de/mbk/DE/portale/bildungsserver/schulen-und-bildungswege/lehrplaene/lehrplaene.allgemeinbildende"},
+  "SN": {"name": "Sachsen", "art": "zusammenfassung", "quelle": "https://www.schulportal.sachsen.de/lplandb/"},
+  "ST": {"name": "Sachsen-Anhalt", "art": "wortlaut", "quelle": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien"},
+  "SH": {"name": "Schleswig-Holstein", "art": "zusammenfassung", "quelle": "https://fachportal.lernnetz.de/sh/fachanforderungen.html"},
+  "TH": {"name": "Thüringen", "art": "zusammenfassung", "quelle": "https://www.schulportal-thueringen.de/lehrplaene"}
+}

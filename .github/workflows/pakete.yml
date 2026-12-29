@@ -1,0 +1,29 @@
+name: Prüfen und Pakete bauen
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/werkzeug.py pruefen
+      - run: python3 scripts/werkzeug.py paket
+  veroeffentlichen:
+    if: github.event_name == 'push'
+    needs: pruefen
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/werkzeug.py paket
+      - name: Pakete an das Release „pakete“ hängen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view pakete >/dev/null 2>&1 || gh release create pakete --title "Pakete zum Hochladen" --notes "ZIP-Dateien für Claude und ChatGPT, automatisch aus dem aktuellen Stand gebaut."
+          gh release upload pakete dist/*.zip --clobber

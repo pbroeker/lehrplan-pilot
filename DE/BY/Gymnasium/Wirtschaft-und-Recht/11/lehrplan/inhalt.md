@@ -1,0 +1,8 @@
+# Übersicht: Lehrplan Gymnasium, Wirtschaft und Recht 11, Bayern
+
+Für diese Jahrgangsstufe gibt es mehrere Fassungen. Zuerst die passende wählen, dann dort `inhalt.md` lesen.
+
+| Fassung | Ordner |
+|---|---|
+| Gymnasium: Wirtschaft und Recht 11 (HG, SG, NTG, MuG, SWG) | `hg-sg-ntg-mug-swg/` |
+| Gymnasium: Wirtschaft und Recht 11 (WWG) | `wwg/` |

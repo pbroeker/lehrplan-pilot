@@ -1,0 +1,239 @@
+#!/usr/bin/env python3
+"""Pflege des Lehrplan-Pilot. Braucht nur Python ab 3.9.
+
+  python3 scripts/werkzeug.py index     Übersichten DE/index.md und DE/<Land>/index.md neu schreiben
+  python3 scripts/werkzeug.py pruefen   Struktur, Quellenangaben und Übersichten prüfen
+  python3 scripts/werkzeug.py paket     ZIP-Dateien zum Hochladen in dist/ bauen
+  python3 scripts/werkzeug.py paket DE/ST/Gymnasium/Biologie DE/ST/Gymnasium/Chemie
+                                        ein eigenes Paket aus diesen Ordnern bauen
+"""
+import json
+import re
+import shutil
+import sys
+import zipfile
+from pathlib import Path
+
+WURZEL = Path(__file__).resolve().parent.parent
+LAENDER = json.loads((WURZEL / "scripts/laender.json").read_text(encoding="utf-8"))
+MAX_DATEIEN = 200  # claude.ai lehnt ZIP-Dateien mit mehr Dateien ab
+ERLAUBT = re.compile(r"^(inhalt|vorbemerkungen|lernbereich-\d{2})\.md$")
+JAHRGANG = re.compile(r"^\d{2}(-\d{2})?$")
+ART = {"wortlaut": "amtlicher Wortlaut", "zusammenfassung": "eigene Zusammenfassung"}
+HINWEIS = "<!-- Automatisch erzeugt mit scripts/werkzeug.py index, nicht von Hand ändern. -->\n"
+
+
+def ordner(pfad):
+    return sorted(p for p in pfad.iterdir() if p.is_dir())
+
+
+def plaene(land):
+    """Liefert (Schulform, Fach, Jahrgang, [Fassungen]) für alle Pläne eines Landes."""
+    for schulform in ordner(land):
+        for fach in ordner(schulform):
+            for jahrgang in ordner(fach):
+                lehrplan = jahrgang / "lehrplan"
+                if lehrplan.is_dir():
+                    fassungen = [f.name for f in ordner(lehrplan)]
+                    yield schulform.name, fach.name, jahrgang.name, fassungen
+
+
+def vorhandene():
+    return [k for k in LAENDER if (WURZEL / "DE" / k).is_dir()]
+
+
+def index_land(kuerzel, eintraege=None):
+    info = LAENDER[kuerzel]
+    if eintraege is None:
+        eintraege = list(plaene(WURZEL / "DE" / kuerzel))
+    zeilen = [
+        f"# {info['name']} ({kuerzel}): vorhandene Lehrpläne\n",
+        HINWEIS,
+        f"- **Pfad:** `DE/{kuerzel}/<Schulform>/<Fach>/<Jahrgang>/lehrplan/inhalt.md`; "
+        "bei Fassungen in Klammern `…/lehrplan/<Fassung>/inhalt.md`",
+        f"- **Art des Textes:** {ART[info['art']]}; Bedingungen in `DE/{kuerzel}/LIZENZ.md`",
+        f"- **Amtliche Quelle:** {info['quelle']}",
+    ]
+    tabelle = {}
+    for schulform, fach, jahrgang, fassungen in eintraege:
+        text = jahrgang + (f" ({', '.join(fassungen)})" if fassungen else "")
+        tabelle.setdefault(schulform, {}).setdefault(fach, []).append(text)
+    for schulform, faecher in tabelle.items():
+        zeilen += [f"\n## {schulform}\n", "| Fach | Jahrgänge |", "|---|---|"]
+        zeilen += [f"| {fach} | {'; '.join(j)} |" for fach, j in faecher.items()]
+    return "\n".join(zeilen) + "\n"
+
+
+def index_gesamt():
+    da = vorhandene()
+    zeilen = [
+        "# Lehrpläne nach Bundesland\n",
+        HINWEIS,
+        "Die Kürzel sind die amtlichen Länderkürzel. Bei vorhandenen Ländern weiter mit `DE/<Kürzel>/index.md`.\n",
+        "## Vorhanden\n",
+        "| Kürzel | Land | Schulformen | Art des Textes |",
+        "|---|---|---|---|",
+    ]
+    for k in da:
+        formen = ", ".join(dict.fromkeys(p[0] for p in plaene(WURZEL / "DE" / k)))
+        zeilen.append(f"| {k} | {LAENDER[k]['name']} | {formen} | {ART[LAENDER[k]['art']]} |")
+    fehlt = [k for k in LAENDER if k not in da]
+    if fehlt:
+        zeilen += ["\n## Noch nicht vorhanden\n", "| Kürzel | Land | Amtliche Quelle |", "|---|---|---|"]
+        zeilen += [f"| {k} | {LAENDER[k]['name']} | {LAENDER[k]['quelle']} |" for k in fehlt]
+    return "\n".join(zeilen) + "\n"
+
+
+def uebersichten():
+    ziel = {WURZEL / "DE/index.md": index_gesamt()}
+    for k in vorhandene():
+        ziel[WURZEL / "DE" / k / "index.md"] = index_land(k)
+    return ziel
+
+
+def pruefen():
+    fehler = []
+
+    def melde(pfad, text):
+        fehler.append(f"{pfad.relative_to(WURZEL)}: {text}")
+
+    for land in ordner(WURZEL / "DE"):
+        if land.name not in LAENDER:
+            melde(land, "unbekanntes Länderkürzel")
+            continue
+        if not (land / "LIZENZ.md").is_file():
+            melde(land, "LIZENZ.md fehlt")
+        for datei in sorted(p for p in land.rglob("*") if p.is_file()):
+            teile = datei.relative_to(land).parts
+            if len(teile) == 1:
+                if teile[0] not in ("LIZENZ.md", "index.md"):
+                    melde(datei, "gehört nicht in den Landesordner")
+                continue
+            if (len(teile) not in (5, 6) or not JAHRGANG.match(teile[2])
+                    or teile[3] != "lehrplan" or not ERLAUBT.match(teile[-1])):
+                melde(datei, "passt nicht zu Schulform/Fach/Jahrgang/lehrplan/[Fassung/]Datei.md")
+                continue
+            text = datei.read_text(encoding="utf-8")
+            unterordner = ordner(datei.parent)
+            if teile[-1] == "inhalt.md":
+                for name in re.findall(r"\| `([^`]+)` \|", text):
+                    if not (datei.parent / name).exists():
+                        melde(datei, f"verweist auf fehlende Datei {name}")
+                for nachbar in datei.parent.glob("*.md"):
+                    if nachbar != datei and nachbar.name not in text:
+                        melde(datei, f"nennt {nachbar.name} nicht")
+                for u in unterordner:
+                    if f"{u.name}/" not in text:
+                        melde(datei, f"nennt die Fassung {u.name} nicht")
+                if unterordner:
+                    continue
+            elif not (datei.parent / "inhalt.md").is_file():
+                melde(datei, "inhalt.md fehlt im Ordner")
+            if "- **Quelle:**" not in text:
+                melde(datei, "Zeile Quelle fehlt")
+            art = re.search(r"^- \*\*Art des Textes:\*\* (.*)$", text, re.M)
+            if not art:
+                melde(datei, "Zeile Art des Textes fehlt")
+            elif not art.group(1).startswith(ART[LAENDER[land.name]["art"]]):
+                melde(datei, f"für {land.name} ist nur „{ART[LAENDER[land.name]['art']]}“ vorgesehen")
+            if land.name == "ST" and "- **Lizenz:** [CC BY-SA" not in text:
+                melde(datei, "Lizenzzeile fehlt")
+    for pfad, soll in uebersichten().items():
+        if not pfad.is_file() or pfad.read_text(encoding="utf-8") != soll:
+            melde(pfad, "veraltet, bitte „werkzeug.py index“ ausführen")
+    for zeile in fehler:
+        print(zeile)
+    print(f"{len(fehler)} Fehler" if fehler else "Alles in Ordnung")
+    return 1 if fehler else 0
+
+
+def dateien(quellen):
+    return sorted(f for q in quellen for f in q.rglob("*.md"))
+
+
+def baue_paket(name, titel, quellen):
+    """Schreibt ein ZIP mit angepasster SKILL.md, passender Übersicht und Lizenz."""
+    inhalt = {}
+    skill = (WURZEL / "SKILL.md").read_text(encoding="utf-8")
+    beschreibung = (
+        f"Lehrplan {titel}. Findet Kompetenzen und Inhalte nach Jahrgangsstufe und liest nur die nötigen "
+        "Dateien. Verwenden, wenn jemand dazu Unterricht, Aufgaben, Klassenarbeiten oder Stoffverteilungspläne "
+        "am Lehrplan ausrichtet oder nach Lehrplanvorgaben fragt."
+    )
+    skill = re.sub(r"^name: .*$", f"name: {name}", skill, count=1, flags=re.M)
+    skill = re.sub(r"^description: .*$", lambda _: f"description: {json.dumps(beschreibung, ensure_ascii=False)}",
+                   skill, count=1, flags=re.M)
+    zusatz = (f"\n**Dieses Paket enthält nur: {titel}.** Andere vorhandene Lehrpläne gibt es online unter der Adresse im Abschnitt "
+              "„Wenn die Dateien nicht lokal vorliegen“.\n")
+    skill = skill.replace("\n## Ablage\n", zusatz + "\n## Ablage\n", 1)
+    inhalt["SKILL.md"] = skill
+    inhalt["DE/index.md"] = index_gesamt()
+    for land in sorted({q.relative_to(WURZEL).parts[1] for q in quellen}):
+        basis = WURZEL / "DE" / land
+        auswahl = [p for p in plaene(basis)
+                   if any((basis / p[0] / p[1] / p[2]).is_relative_to(q) or q.is_relative_to(basis / p[0] / p[1] / p[2])
+                          for q in quellen)]
+        inhalt[f"DE/{land}/index.md"] = index_land(land, auswahl)
+        inhalt[f"DE/{land}/LIZENZ.md"] = (basis / "LIZENZ.md").read_text(encoding="utf-8")
+    for f in dateien(quellen):
+        inhalt.setdefault(f.relative_to(WURZEL).as_posix(), f.read_text(encoding="utf-8"))
+    if len(inhalt) > MAX_DATEIEN:
+        sys.exit(f"{name}: {len(inhalt)} Dateien, erlaubt sind {MAX_DATEIEN}. Bitte weniger Ordner wählen.")
+    ziel = WURZEL / "dist" / f"{name}.zip"
+    with zipfile.ZipFile(ziel, "w", zipfile.ZIP_DEFLATED) as z:
+        for pfad, text in inhalt.items():
+            z.writestr(zipfile.ZipInfo(f"{name}/{pfad}"), text.encode("utf-8"), zipfile.ZIP_DEFLATED)
+    print(f"dist/{ziel.name}: {len(inhalt)} Dateien, {ziel.stat().st_size // 1024} KB")
+
+
+def kurz(text):
+    for a, b in (("ä", "ae"), ("ö", "oe"), ("ü", "ue"), ("ß", "ss")):
+        text = text.replace(a, b)
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def paket(auswahl):
+    dist = WURZEL / "dist"
+    if auswahl:
+        dist.mkdir(exist_ok=True)
+        quellen = [(WURZEL / a).resolve() for a in auswahl]
+        for q in quellen:
+            if not q.is_dir() or not q.is_relative_to(WURZEL / "DE") or len(q.relative_to(WURZEL).parts) < 3:
+                sys.exit(f"Kein Lehrplan-Ordner: {q}")
+        titel = "; ".join(f"{LAENDER[t[1]]['name']}, {', '.join(t[2:])}"
+                          for t in (q.relative_to(WURZEL).parts for q in quellen))
+        baue_paket("lehrplan-auswahl", titel, quellen)
+        return 0
+    shutil.rmtree(dist, ignore_errors=True)
+    dist.mkdir()
+    for k in vorhandene():
+        name = LAENDER[k]["name"]
+        for schulform in ordner(WURZEL / "DE" / k):
+            if len(dateien([schulform])) + 4 <= MAX_DATEIEN:
+                faecher = ", ".join(f.name for f in ordner(schulform))
+                baue_paket(f"lehrplan-{kurz(k)}-{kurz(schulform.name)}",
+                           f"{name}, {schulform.name} ({faecher})", [schulform])
+                continue
+            for fach in ordner(schulform):
+                baue_paket(f"lehrplan-{kurz(k)}-{kurz(schulform.name)}-{kurz(fach.name)}",
+                           f"{name}, {schulform.name}, {fach.name}", [fach])
+    return 0
+
+
+def main():
+    befehl = sys.argv[1] if len(sys.argv) > 1 else ""
+    if befehl == "index":
+        for pfad, text in uebersichten().items():
+            pfad.write_text(text, encoding="utf-8")
+            print(pfad.relative_to(WURZEL))
+        return 0
+    if befehl == "pruefen":
+        return pruefen()
+    if befehl == "paket":
+        return paket(sys.argv[2:])
+    print(__doc__)
+    return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())
