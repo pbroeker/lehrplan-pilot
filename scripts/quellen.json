@@ -216,7 +216,7 @@
   "updates": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien"
  },
  "ST/Gymnasium/Wirtschaftslehre": {
-  "original": "https://www.bildung-lsa.de/files/b45de329c361a40a2f0a7211902d5815/FLP_Wirtschaftslehre_010824_LTd.pdf",
+  "original": "https://lisa.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MK/LISA/Unterricht/Lehrplaene/Gym/FLP_Wirtschaftslehre_010824_LTd.pdf",
   "updates": "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien"
  },
  "ST/Sekundarschule/Biologie": {
@@ -252,7 +252,7 @@
   "updates": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/"
  },
  "BE/Jahrgangsstufen-1-10/Deutsch": {
-  "original": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+  "original": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/rlp-deutsch_1-10-teil-c.pdf",
   "updates": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/"
  },
  "BE/Jahrgangsstufen-1-10/Sozialwissenschaften-Wirtschaftswissenschaft": {
@@ -264,19 +264,19 @@
   "updates": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/"
  },
  "BE/Jahrgangsstufen-1-10/Englisch": {
-  "original": "https://berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/moderne-fremdsprachen-teil-c.pdf",
+  "original": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/moderne-fremdsprachen-teil-c.pdf",
   "updates": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/klasse-1-10/"
  },
  "BE/Oberstufe/Biologie": {
-  "original": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/gymnasiale_oberstufe/Materialien_RLP_GOST_Nawi/2021_12_01_RLP_GOST_Teil_C_Biologie.pdf",
+  "original": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/rlp_go_teil_c_biologie_2021.pdf",
   "updates": "https://bildungsserver.berlin-brandenburg.de/gymnasiale-oberstufe/rahmenlehrplaene-gost-bio-chemie-und-physik"
  },
  "BE/Oberstufe/Chemie": {
-  "original": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/gymnasiale_oberstufe/Materialien_RLP_GOST_Nawi/2021_12_01_RLP_GOST_Teil_C_Chemie.pdf",
+  "original": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/rlp_go_teil_c-chemie_2021.pdf",
   "updates": "https://bildungsserver.berlin-brandenburg.de/gymnasiale-oberstufe/rahmenlehrplaene-gost-bio-chemie-und-physik"
  },
  "BE/Oberstufe/Physik": {
-  "original": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/gymnasiale_oberstufe/Materialien_RLP_GOST_Nawi/2021_12_01_RLP_GOST_Teil_C_Physik.pdf",
+  "original": "https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/rlp_go_teil_c_physik_2021.pdf",
   "updates": "https://bildungsserver.berlin-brandenburg.de/gymnasiale-oberstufe/rahmenlehrplaene-gost-bio-chemie-und-physik"
  },
  "BE/Oberstufe/Deutsch": {

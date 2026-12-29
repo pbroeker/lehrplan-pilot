@@ -1,9 +1,12 @@
-# Lernbereich 1: Schwerpunkt Biologie (ca. 56 Std.) NT6 1.1: Erkenntnisse gewinnen – kommunizieren – bewerten
+# Lernbereich 1: Schwerpunkt Biologie
 
 - **Gilt für:** Bayern, Gymnasium: Natur und Technik 6
 - **Quelle:** [LehrplanPLUS Bayern](https://www.lehrplanplus.bayern.de/), Staatsinstitut für Schulqualität und Bildungsforschung München (ISB), PDF-Auszug vom 12.08.2026
 - **Art des Textes:** amtlicher Wortlaut; nur die Nummern der einzelnen Punkte sind selbst vergeben
+- **Stunden:** ca. 56 Std.
 - **Wegweiser:** `inhalt.md`
+
+## 1.1 Erkenntnisse gewinnen – kommunizieren – bewerten
 
 **Kompetenzerwartungen**
 
@@ -36,7 +39,7 @@ Die Schülerinnen und Schüler …
 - **NT6-1-I6** beschreibende und bewertende Aussagen (z. B. anthropomorphe Darstellungen)
 - **NT6-1-I7** Gesundheitsbewusstsein und Verantwortung: u. a. Schutz der biologischen Vielfalt, Tierschutz bei Heim- und Nutztieren
 
-## 1.2 Samenpflanzen als Lebewesen (ca. 16 Std.) NT6 : Fortpflanzung, Wachstum und Individualentwicklung
+## 1.2 Samenpflanzen als Lebewesen (ca. 16 Std.) – Fortpflanzung, Wachstum und Individualentwicklung
 
 **Kompetenzerwartungen**
 
@@ -85,7 +88,7 @@ Die Schülerinnen und Schüler …
 - **NT6-1.2.2-I2** Reizbarkeit bei Pflanzen am Beispiel von Reaktionen auf Licht: pflanzliche Bewegungen, z. B. Öffnen und Schließen der Blütenblätter, Krümmung hin zum Licht
 - **NT6-1.2.2-I3** stark vereinfachter Mechanismus der Informationsaufnahme und der aktiven Bewegung als Reaktion auf einen Reiz am Beispiel des Phototropismus, Vergleich mit einer Reiz-Reaktions-Kette beim Menschen
 
-## 1.3 Biodiversität bei Wirbeltieren – Variabilität und Angepasstheit (ca. 26 Std.) NT6 : Aktive Bewegung
+## 1.3 Biodiversität bei Wirbeltieren – Variabilität und Angepasstheit (ca. 26 Std.) – Aktive Bewegung
 
 **Kompetenzerwartungen**
 

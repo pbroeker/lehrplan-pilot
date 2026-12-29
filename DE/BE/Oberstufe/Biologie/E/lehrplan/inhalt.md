@@ -4,7 +4,7 @@
 
 - **Gilt für:** Berlin und Brandenburg, Biologie, Einführungsphase in Klasse 11 an Schulformen mit dreijähriger Oberstufe
 - **Quelle:** Rahmenlehrplan für die gymnasiale Oberstufe, Teil C Biologie, 2021, Kapitel 3.1; Senatsverwaltung für Bildung, Jugend und Familie Berlin und Ministerium für Bildung, Jugend und Sport Brandenburg
-- **Original:** https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/gymnasiale_oberstufe/Materialien_RLP_GOST_Nawi/2021_12_01_RLP_GOST_Teil_C_Biologie.pdf
+- **Original:** https://www.berlin.de/sen/bildung/unterricht/faecher-rahmenlehrplaene/rahmenlehrplaene/rlp_go_teil_c_biologie_2021.pdf
 - **Updates:** https://bildungsserver.berlin-brandenburg.de/gymnasiale-oberstufe/rahmenlehrplaene-gost-bio-chemie-und-physik
 - **Gültigkeit:** Einführungsphase ab Schuljahr 2022/23
 - **Art des Textes:** eigene Zusammenfassung in eigenen Worten, **kein amtlicher Wortlaut**; verbindlich ist nur der Originallehrplan
