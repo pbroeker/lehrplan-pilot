@@ -4,7 +4,7 @@
 
 - **Gilt für:** Bayern, Realschule: Mathematik 9 (II/III)
 - **Quelle:** [LehrplanPLUS Bayern](https://www.lehrplanplus.bayern.de/), Staatsinstitut für Schulqualität und Bildungsforschung München (ISB), PDF-Auszug vom 13.08.2026
-- **Original:** https://www.lehrplanplus.bayern.de/
+- **Original:** https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/9/mathematik/wpfg2-3
 - **Art des Textes:** amtlicher Wortlaut; nur die Nummern der einzelnen Punkte sind selbst vergeben
 - **Formeln:** Im PDF fehlende Formeln sind nach der Webseite ergänzt
 - **Ablage:** `DE/BY/Realschule/Mathematik/09/lehrplan/wpfg-2-3/`

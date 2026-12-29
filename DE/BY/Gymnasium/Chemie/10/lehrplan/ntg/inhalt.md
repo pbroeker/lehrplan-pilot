@@ -4,7 +4,7 @@
 
 - **Gilt für:** Bayern, Gymnasium: Chemie 10 (NTG)
 - **Quelle:** [LehrplanPLUS Bayern](https://www.lehrplanplus.bayern.de/), Staatsinstitut für Schulqualität und Bildungsforschung München (ISB), PDF-Auszug vom 09.08.2026
-- **Original:** https://www.lehrplanplus.bayern.de/
+- **Original:** https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/chemie/ch-ntg
 - **Art des Textes:** amtlicher Wortlaut; nur die Nummern der einzelnen Punkte sind selbst vergeben
 - **Ablage:** `DE/BY/Gymnasium/Chemie/10/lehrplan/ntg/`
 

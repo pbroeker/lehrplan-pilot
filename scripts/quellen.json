@@ -297,5 +297,464 @@
  },
  "BY": {
   "original": "https://www.lehrplanplus.bayern.de/"
+ },
+ "BY/Gymnasium/Biologie/08": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/biologie"
+ },
+ "BY/Gymnasium/Biologie/09": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/biologie"
+ },
+ "BY/Gymnasium/Biologie/10": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/biologie"
+ },
+ "BY/Gymnasium/Biologie/12/erhoeht": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/biologie/erhoeht"
+ },
+ "BY/Gymnasium/Biologie/12/grundlegend": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/biologie/grundlegend"
+ },
+ "BY/Gymnasium/Biologie/13/erhoeht": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/biologie/erhoeht"
+ },
+ "BY/Gymnasium/Biologie/13/grundlegend": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/biologie/grundlegend"
+ },
+ "BY/Gymnasium/Chemie/08/ntg": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/chemie/ch-ntg"
+ },
+ "BY/Gymnasium/Chemie/09/hg-sg-mug-wwg-swg": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/chemie/ch"
+ },
+ "BY/Gymnasium/Chemie/09/ntg": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/chemie/ch-ntg"
+ },
+ "BY/Gymnasium/Chemie/10/hg-sg-mug-wwg-swg": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/chemie/ch"
+ },
+ "BY/Gymnasium/Chemie/10/ntg": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/chemie/ch-ntg"
+ },
+ "BY/Gymnasium/Chemie/11/ntg": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/chemie"
+ },
+ "BY/Gymnasium/Chemie/12/erhoeht": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/chemie/erhoeht"
+ },
+ "BY/Gymnasium/Chemie/12/grundlegend": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/chemie/grundlegend"
+ },
+ "BY/Gymnasium/Chemie/13/erhoeht": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/chemie/erhoeht"
+ },
+ "BY/Gymnasium/Chemie/13/grundlegend": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/chemie/grundlegend"
+ },
+ "BY/Gymnasium/Deutsch/05": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/5/deutsch"
+ },
+ "BY/Gymnasium/Deutsch/06": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/deutsch"
+ },
+ "BY/Gymnasium/Deutsch/07": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/7/deutsch"
+ },
+ "BY/Gymnasium/Deutsch/08": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/deutsch"
+ },
+ "BY/Gymnasium/Deutsch/09": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/deutsch"
+ },
+ "BY/Gymnasium/Deutsch/10": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/deutsch"
+ },
+ "BY/Gymnasium/Deutsch/11": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/deutsch"
+ },
+ "BY/Gymnasium/Deutsch/12/erhoeht": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/deutsch/regulaer"
+ },
+ "BY/Gymnasium/Deutsch/12/vertiefungskurs": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/deutsch/vertieft"
+ },
+ "BY/Gymnasium/Deutsch/13": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/deutsch"
+ },
+ "BY/Gymnasium/Englisch/05": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/5/englisch"
+ },
+ "BY/Gymnasium/Englisch/06/fremdsprache-1": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/englisch/1-fremdsprache"
+ },
+ "BY/Gymnasium/Englisch/06/fremdsprache-2": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/englisch/2-fremdsprache"
+ },
+ "BY/Gymnasium/Englisch/07/fremdsprache-1": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/7/englisch/1-fremdsprache"
+ },
+ "BY/Gymnasium/Englisch/07/fremdsprache-2": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/7/englisch/2-fremdsprache"
+ },
+ "BY/Gymnasium/Englisch/08/fremdsprache-1": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/englisch/1-fremdsprache"
+ },
+ "BY/Gymnasium/Englisch/08/fremdsprache-2": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/englisch/2-fremdsprache"
+ },
+ "BY/Gymnasium/Englisch/09/fremdsprache-1": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/englisch/1-fremdsprache"
+ },
+ "BY/Gymnasium/Englisch/09/fremdsprache-2": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/englisch/2-fremdsprache"
+ },
+ "BY/Gymnasium/Englisch/10": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/englisch"
+ },
+ "BY/Gymnasium/Englisch/11": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/englisch"
+ },
+ "BY/Gymnasium/Englisch/12/erhoeht": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/englisch/erhoeht"
+ },
+ "BY/Gymnasium/Englisch/12/grundlegend": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/englisch/grundlegend"
+ },
+ "BY/Gymnasium/Englisch/13/erhoeht": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/englisch/erhoeht"
+ },
+ "BY/Gymnasium/Englisch/13/grundlegend": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/englisch/grundlegend"
+ },
+ "BY/Gymnasium/Mathematik/05": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/5/mathematik"
+ },
+ "BY/Gymnasium/Mathematik/06": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/mathematik"
+ },
+ "BY/Gymnasium/Mathematik/07": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/7/mathematik"
+ },
+ "BY/Gymnasium/Mathematik/08": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/mathematik"
+ },
+ "BY/Gymnasium/Mathematik/09": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/mathematik"
+ },
+ "BY/Gymnasium/Mathematik/10": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/mathematik"
+ },
+ "BY/Gymnasium/Mathematik/11": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/mathematik"
+ },
+ "BY/Gymnasium/Mathematik/12/erhoeht": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/mathematik/regulaer"
+ },
+ "BY/Gymnasium/Mathematik/12/vertiefungskurs": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/mathematik/vertieft"
+ },
+ "BY/Gymnasium/Mathematik/13": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/mathematik"
+ },
+ "BY/Gymnasium/Natur-und-Technik/05": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/5/nt_gym"
+ },
+ "BY/Gymnasium/Natur-und-Technik/06": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/nt_gym"
+ },
+ "BY/Gymnasium/Natur-und-Technik/07": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/7/nt_gym"
+ },
+ "BY/Gymnasium/Physik/08": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/physik"
+ },
+ "BY/Gymnasium/Physik/09": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/physik"
+ },
+ "BY/Gymnasium/Physik/10": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/physik"
+ },
+ "BY/Gymnasium/Physik/11": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/physik"
+ },
+ "BY/Gymnasium/Physik/12/biophysik": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/physik/grundlegend-bio"
+ },
+ "BY/Gymnasium/Physik/12/erhoeht": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/physik/erhoeht"
+ },
+ "BY/Gymnasium/Physik/12/grundlegend": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/physik/grundlegend"
+ },
+ "BY/Gymnasium/Physik/13/astrophysik": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/physik/grundlegend-astro"
+ },
+ "BY/Gymnasium/Physik/13/erhoeht": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/physik/erhoeht"
+ },
+ "BY/Gymnasium/Physik/13/grundlegend": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/physik/grundlegend"
+ },
+ "BY/Gymnasium/Wirtschaft-und-Recht/08": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/wirtschaft-und-recht"
+ },
+ "BY/Gymnasium/Wirtschaft-und-Recht/09": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/wirtschaft-und-recht"
+ },
+ "BY/Gymnasium/Wirtschaft-und-Recht/10/hg-sg-ntg-mug-swg": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/wirtschaft-und-recht/andere"
+ },
+ "BY/Gymnasium/Wirtschaft-und-Recht/10/wwg": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/wirtschaft-und-recht/wwg"
+ },
+ "BY/Gymnasium/Wirtschaft-und-Recht/11/hg-sg-ntg-mug-swg": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/wirtschaft-und-recht/andere"
+ },
+ "BY/Gymnasium/Wirtschaft-und-Recht/11/wwg": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/wirtschaft-und-recht/wwg"
+ },
+ "BY/Gymnasium/Wirtschaft-und-Recht/12/erhoeht": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/wirtschaft-und-recht/erhoeht"
+ },
+ "BY/Gymnasium/Wirtschaft-und-Recht/12/grundlegend": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/wirtschaft-und-recht/grundlegend"
+ },
+ "BY/Gymnasium/Wirtschaft-und-Recht/13/erhoeht": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/wirtschaft-und-recht/erhoeht"
+ },
+ "BY/Gymnasium/Wirtschaft-und-Recht/13/grundlegend": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/wirtschaft-und-recht/grundlegend"
+ },
+ "BY/Mittelschule/Deutsch/05": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/5/deutsch"
+ },
+ "BY/Mittelschule/Deutsch/06": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/6/deutsch"
+ },
+ "BY/Mittelschule/Deutsch/07/m-zug": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/7/deutsch/mittlere-reife-klasse"
+ },
+ "BY/Mittelschule/Deutsch/07/regelklasse": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/7/deutsch/regelklasse"
+ },
+ "BY/Mittelschule/Deutsch/08/m-zug": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/deutsch/mittlere-reife-klasse"
+ },
+ "BY/Mittelschule/Deutsch/08/regelklasse": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/deutsch/regelklasse"
+ },
+ "BY/Mittelschule/Deutsch/09/m-zug": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/deutsch/mittlere-reife-klasse"
+ },
+ "BY/Mittelschule/Deutsch/09/regelklasse": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/deutsch/regelklasse"
+ },
+ "BY/Mittelschule/Deutsch/10": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/10/deutsch"
+ },
+ "BY/Mittelschule/Englisch/05": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/5/englisch"
+ },
+ "BY/Mittelschule/Englisch/06": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/6/englisch"
+ },
+ "BY/Mittelschule/Englisch/07/m-zug": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/7/englisch/mittlere-reife-klasse"
+ },
+ "BY/Mittelschule/Englisch/07/regelklasse": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/7/englisch/regelklasse"
+ },
+ "BY/Mittelschule/Englisch/08/m-zug": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/englisch/mittlere-reife-klasse"
+ },
+ "BY/Mittelschule/Englisch/08/regelklasse": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/englisch/regelklasse"
+ },
+ "BY/Mittelschule/Englisch/09/m-zug": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/englisch/mittlere-reife-klasse"
+ },
+ "BY/Mittelschule/Englisch/09/regelklasse": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/englisch/regelklasse"
+ },
+ "BY/Mittelschule/Englisch/10": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/10/englisch"
+ },
+ "BY/Mittelschule/Mathematik/05": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/5/mathematik"
+ },
+ "BY/Mittelschule/Mathematik/06": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/6/mathematik"
+ },
+ "BY/Mittelschule/Mathematik/07/m-zug": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/7/mathematik/mittlere-reife-klasse"
+ },
+ "BY/Mittelschule/Mathematik/07/regelklasse": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/7/mathematik/regelklasse"
+ },
+ "BY/Mittelschule/Mathematik/08/m-zug": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/mathematik/mittlere-reife-klasse"
+ },
+ "BY/Mittelschule/Mathematik/08/regelklasse": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/mathematik/regelklasse"
+ },
+ "BY/Mittelschule/Mathematik/09/m-zug": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/mathematik/mittlere-reife-klasse"
+ },
+ "BY/Mittelschule/Mathematik/09/regelklasse": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/mathematik/regelklasse"
+ },
+ "BY/Mittelschule/Mathematik/10": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/10/mathematik"
+ },
+ "BY/Mittelschule/Natur-und-Technik/05": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/5/nt"
+ },
+ "BY/Mittelschule/Natur-und-Technik/06": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/6/nt"
+ },
+ "BY/Mittelschule/Natur-und-Technik/07/m-zug": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/7/nt/mittlere-reife-klasse"
+ },
+ "BY/Mittelschule/Natur-und-Technik/07/regelklasse": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/7/nt/regelklasse"
+ },
+ "BY/Mittelschule/Natur-und-Technik/08/m-zug": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/nt/mittlere-reife-klasse"
+ },
+ "BY/Mittelschule/Natur-und-Technik/08/regelklasse": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/nt/regelklasse"
+ },
+ "BY/Mittelschule/Natur-und-Technik/09/m-zug": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/nt/mittlere-reife-klasse"
+ },
+ "BY/Mittelschule/Natur-und-Technik/09/regelklasse": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/nt/regelklasse"
+ },
+ "BY/Mittelschule/Natur-und-Technik/10": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/10/nt"
+ },
+ "BY/Realschule/Biologie/05": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/5/biologie"
+ },
+ "BY/Realschule/Biologie/06": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/6/biologie"
+ },
+ "BY/Realschule/Biologie/07": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/7/biologie"
+ },
+ "BY/Realschule/Biologie/08": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/8/biologie"
+ },
+ "BY/Realschule/Biologie/10": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/10/biologie"
+ },
+ "BY/Realschule/Chemie/08": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/8/chemie"
+ },
+ "BY/Realschule/Chemie/09/wpfg-1": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/9/chemie/wpfg1"
+ },
+ "BY/Realschule/Chemie/09/wpfg-2-3": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/9/chemie/wpfg2-3"
+ },
+ "BY/Realschule/Chemie/10/wpfg-1": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/10/chemie/wpfg1"
+ },
+ "BY/Realschule/Chemie/10/wpfg-2-3": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/10/chemie/wpfg2-3"
+ },
+ "BY/Realschule/Deutsch/05": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/5/deutsch"
+ },
+ "BY/Realschule/Deutsch/06": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/6/deutsch"
+ },
+ "BY/Realschule/Deutsch/07": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/7/deutsch"
+ },
+ "BY/Realschule/Deutsch/08": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/8/deutsch"
+ },
+ "BY/Realschule/Deutsch/09": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/9/deutsch"
+ },
+ "BY/Realschule/Deutsch/10": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/10/deutsch"
+ },
+ "BY/Realschule/Englisch/05": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/5/englisch"
+ },
+ "BY/Realschule/Englisch/06": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/6/englisch"
+ },
+ "BY/Realschule/Englisch/07": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/7/englisch"
+ },
+ "BY/Realschule/Englisch/08": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/8/englisch"
+ },
+ "BY/Realschule/Englisch/09": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/9/englisch"
+ },
+ "BY/Realschule/Englisch/10": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/10/englisch"
+ },
+ "BY/Realschule/Mathematik/05": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/5/mathematik"
+ },
+ "BY/Realschule/Mathematik/06": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/6/mathematik"
+ },
+ "BY/Realschule/Mathematik/07/wpfg-1": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/7/mathematik/wpfg1"
+ },
+ "BY/Realschule/Mathematik/07/wpfg-2-3": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/7/mathematik/wpfg2-3"
+ },
+ "BY/Realschule/Mathematik/08/wpfg-1": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/8/mathematik/wpfg1"
+ },
+ "BY/Realschule/Mathematik/08/wpfg-2-3": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/8/mathematik/wpfg2-3"
+ },
+ "BY/Realschule/Mathematik/09/wpfg-1": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/9/mathematik/wpfg1"
+ },
+ "BY/Realschule/Mathematik/09/wpfg-2-3": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/9/mathematik/wpfg2-3"
+ },
+ "BY/Realschule/Mathematik/10/wpfg-1": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/10/mathematik/wpfg1"
+ },
+ "BY/Realschule/Mathematik/10/wpfg-2-3": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/10/mathematik/wpfg2-3"
+ },
+ "BY/Realschule/Physik/07": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/7/physik"
+ },
+ "BY/Realschule/Physik/08/wpfg-1": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/8/physik/wpfg1"
+ },
+ "BY/Realschule/Physik/08/wpfg-2-3": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/8/physik/wpfg2-3"
+ },
+ "BY/Realschule/Physik/09/wpfg-1": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/9/physik/wpfg1"
+ },
+ "BY/Realschule/Physik/09/wpfg-2-3": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/9/physik/wpfg2-3"
+ },
+ "BY/Realschule/Physik/10/wpfg-1": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/10/physik/wpfg1"
+ },
+ "BY/Realschule/Physik/10/wpfg-2-3": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/10/physik/wpfg2-3"
+ },
+ "BY/Realschule/Wirtschaft-und-Recht/08": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/8/wirtschaft-und-recht"
+ },
+ "BY/Realschule/Wirtschaft-und-Recht/09/wpfg-1-3": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/9/wirtschaft-und-recht/wpfg1-3"
+ },
+ "BY/Realschule/Wirtschaft-und-Recht/09/wpfg-2": {
+  "original": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/9/wirtschaft-und-recht/wpfg2"
  }
 }
