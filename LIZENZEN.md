@@ -7,6 +7,7 @@ Für diese Repo gibt es **keine gemeinsame Lizenz**, weil jedes Land eigene Bedi
 | `DE/BY/` Bayern | amtlicher Wortlaut | Lehrplantexte laut Herausgeber nicht urheberrechtlich geschützt, siehe [DE/BY/LIZENZ.md](DE/BY/LIZENZ.md) |
 | `DE/ST/` Sachsen-Anhalt | amtlicher Wortlaut | CC BY-SA 3.0, Wirtschaftslehre CC BY-SA 4.0, siehe [DE/ST/LIZENZ.md](DE/ST/LIZENZ.md) |
 | `DE/NW/` Nordrhein-Westfalen | eigene Zusammenfassung | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), siehe [DE/NW/LIZENZ.md](DE/NW/LIZENZ.md) |
+| `DE/SN/` Sachsen | eigene Zusammenfassung | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), siehe [DE/SN/LIZENZ.md](DE/SN/LIZENZ.md) |
 | `DE/BE/` Berlin und `DE/BB/` Brandenburg | eigene Zusammenfassung | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), siehe [DE/BE/LIZENZ.md](DE/BE/LIZENZ.md) und [DE/BB/LIZENZ.md](DE/BB/LIZENZ.md) |
 | alles andere (`SKILL.md`, `scripts/`, README, Übersichten `index.md`) | eigene Arbeit | MIT, Text unten |
 

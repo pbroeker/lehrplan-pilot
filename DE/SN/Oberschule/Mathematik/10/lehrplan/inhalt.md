@@ -1,0 +1,9 @@
+# Übersicht: Lehrplan Oberschule, Mathematik, Klassenstufe 10, Sachsen
+
+Hier gibt es mehrere Fassungen. Zuerst die passende wählen, dann dort `inhalt.md` lesen.
+
+- **Quelle:** Lehrplan Oberschule, Mathematik, 2004/2009/2019; Sächsisches Staatsministerium für Kultus
+
+| Fassung | Ordner |
+|---|---|
+| Realschulbildungsgang | `realschulbildungsgang/` |

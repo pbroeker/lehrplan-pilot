@@ -1,0 +1,10 @@
+# Übersicht: Lehrplan Oberschule, Chemie, Klassenstufe 8, Sachsen
+
+Hier gibt es mehrere Fassungen. Zuerst die passende wählen, dann dort `inhalt.md` lesen.
+
+- **Quelle:** Lehrplan Oberschule, Chemie, 2004/2009/2019; Sächsisches Staatsministerium für Kultus
+
+| Fassung | Ordner |
+|---|---|
+| Hauptschulbildungsgang | `hauptschulbildungsgang/` |
+| Realschulbildungsgang | `realschulbildungsgang/` |
